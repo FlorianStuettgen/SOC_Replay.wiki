@@ -57,7 +57,7 @@ This wiki provides a guide to EvoSec’s architecture, hardware, software, autom
 - **Virtualization & Lab Testing** – Multi-VM experiments, containerized services, hypervisor snapshots  
 - **Security Research & Honeypots** – Low-interaction honeypots, tar pits, IDS/IPS monitoring, attacker behavior analysis  
 - **Dynamic Network Orchestration** – Millisecond-scale VLAN shifts and automated containment  
-- **Automation & CI/CD** – LLM-driven event responses, IaC provisioning, and pipeline deployment  
+- **Automation** – AI-driven event responses, IaC provisioning, and pipeline deployment  
 - **Monitoring & Telemetry** – Real-time dashboards, ELK logging, and metrics-driven alerts  
 - **Portfolio & Educational Demonstration** – Showcases enterprise lab practices and research-grade workflows  
 
@@ -68,18 +68,18 @@ This wiki provides a guide to EvoSec’s architecture, hardware, software, autom
 EvoSec-Lab implements **multi-layered zero-trust security** with:
 
 - Segmented VLANs across Lab, Core, DMZ, Management, Honeypot, and Guest zones  
-- LLM agent orchestration for automated threat detection and response  
+- AI agent orchestration for automated threat detection and response  
 - SOC-integrated monitoring and logging with SELKS + Suricata IDS/IPS  
 - Automated containment of suspicious VMs and dynamic traffic isolation  
 
 ---
 
-##  LLM-Driven Automation
+##  AI-Driven Automation
 
 - Real-time VLAN reassignment for VM isolation or testing  
 - Automatic honeypot and tar pit activation  
 - Anomaly detection and event-driven remediation  
-- Integration with CI/CD pipelines for deployment, patching, and configuration updates  
+- Integration with pipelines for deployment, patching, and configuration updates  
 
 ---
 
