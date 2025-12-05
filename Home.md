@@ -2,6 +2,10 @@
 
 # EvoSec 
 
+</div>
+
+<div align="left">
+
 ![test2](https://github.com/user-attachments/assets/f6336201-7b27-4220-bf2b-39676c8247c8)
 
 </div>
@@ -52,43 +56,34 @@ This wiki provides a guide to EvoSec’s architecture, hardware, software, autom
 
 ---
 
-##  EvoSec-Lab Capabilities
+## EvoSec Capabilities
 
-- **Virtualization & Lab Testing** – Multi-VM experiments, containerized services, hypervisor snapshots  
-- **Security Research & Honeypots** – Low-interaction honeypots, tar pits, IDS/IPS monitoring, attacker behavior analysis  
-- **Dynamic Network Orchestration** – Millisecond-scale VLAN shifts and automated containment  
-- **Automation** – AI-driven event responses, IaC provisioning, and pipeline deployment  
-- **Monitoring & Telemetry** – Real-time dashboards, ELK logging, and metrics-driven alerts  
-- **Portfolio & Educational Demonstration** – Showcases enterprise lab practices and research-grade workflows  
+EvoSec provides a comprehensive environment for cybersecurity research experimentation and demonstration, from multi-VM experiments and containerized services to hypervisor snapshots for flexible and reproducible lab testing. 
 
----
+The platform integrates honeypots, tar pits, and IDS/IPS systems to enable controlled analysis of attacker behavior and threat research, while dynamic network orchestration allows millisecond-scale VLAN reconfigurations and automated containment, simulating complex operational scenarios. 
 
-##  Security First
-
-EvoSec-Lab implements **multi-layered zero-trust security** with:
-
-- Segmented VLANs across Lab, Core, DMZ, Management, Honeypot, and Guest zones  
-- AI agent orchestration for automated threat detection and response  
-- SOC-integrated monitoring and logging with SELKS + Suricata IDS/IPS  
-- Automated containment of suspicious VMs and dynamic traffic isolation  
+AI-driven automation, Infrastructure-as-Code provisioning, and pipelines ensure seamless, scalable operations, while real-time dashboards, logging, and alerts provide complete observability and actionable insights. Designed with reproducibility and demonstration in mind, EvoSec-Lab serves as a professional and educational showcase of enterprise lab practices and research-grade workflows.
 
 ---
 
-##  AI-Driven Automation
+## Security First
 
-- Real-time VLAN reassignment for VM isolation or testing  
-- Automatic honeypot and tar pit activation  
-- Anomaly detection and event-driven remediation  
-- Integration with pipelines for deployment, patching, and configuration updates  
+EvoSec is built around a multi-layered zero-trust security model, combining segmented VLANs, AI-driven threat detection, and SOC-integrated monitoring. Suspicious activity is automatically contained, and dynamic traffic isolation ensures the environment remains secure and resilient. This approach enables advanced experimentation without compromising operational safety.
+
 
 ---
 
-##  Observability & Telemetry
+## AI-Driven Automation
 
-- **Metrics**: CPU, memory, storage I/O, network traffic  
-- **Logging**: Centralized via ELK, alert correlation, and historical trend analysis  
-- **Dashboards**: Grafana displays live system health, security events, and automation triggers  
-- **SOC Integration**: Real-time monitoring and analysis of attacks or anomalies  
+EvoSec harnesses AI to orchestrate lab operations in real time, enabling dynamic VLAN reassignment, automated honeypot and tar pit activation, and rapid anomaly detection with event-driven remediation. Integration with CI/CD and Infrastructure-as-Code pipelines ensures seamless deployment, patching, and configuration updates, providing a fully automated and responsive research environment.
+
+---
+
+## Observability & Telemetry
+
+EvoSec provides comprehensive observability and telemetry, capturing metrics such as CPU, memory, storage I/O, and network traffic. Centralized logging via ELK enables alert correlation and historical trend analysis, while Grafana dashboards visualize system health, security events, and automation triggers in real time. 
+
+SOC integration ensures continuous monitoring and analysis of attacks or anomalies, delivering actionable insights across the environment.
 
 ---
 
@@ -100,17 +95,8 @@ EvoSec-Lab implements **multi-layered zero-trust security** with:
 
 ## 🚀 Why EvoSec-Lab?
 
-- **Portfolio-Ready** – Demonstrates cutting-edge lab design, automation, and security practices  
-- **Safe Experimentation** – Test attacks and network configurations without risking production  
-- **AI & Automation Integration** – Combines LLM orchestration with traditional IaC pipelines  
-- **Modular & Reproducible** – Fully documented for replication, research, or educational use  
+EvoSec-Lab combines enterprise-grade infrastructure, AI-driven automation, and research-ready security into a single, fully reproducible environment. 
 
----
+It enables safe experimentation with attacks, network configurations, and defensive strategies while showcasing advanced lab design and practices. 
 
-> “EvoSec-Lab merges enterprise-grade infrastructure, AI-driven orchestration, and research-ready security in a single, reproducible environment.”
-
----
-
-### 💡 Get Started
-
-Explore the sections above to **dive deep into the lab’s design, architecture, and use cases**. Whether for professional showcase, research, or teaching, EvoSec-Lab provides a **comprehensive and visually engaging portfolio demonstration**.
+Modular, documented, and visually engaging, EvoSec-Lab is ideal for professional demonstration, research, and educational use.
