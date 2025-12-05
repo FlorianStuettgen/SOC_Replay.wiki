@@ -8,7 +8,7 @@
 
 ---
 
-## 🌟 Welcome to EvoSec
+##  Welcome to EvoSec
 
 A research-grade cybersecurity lab designed for experimentation, innovation, and operational insight.
 
@@ -20,21 +20,24 @@ This wiki provides a guide to EvoSec’s architecture, hardware, software, autom
 
 ---
 
-## 📌 Key Features
+##  Key Features
 
 | Feature | Description |
-|---------|-------------|
-| **Enterprise-Grade Hardware** | Dell R710 hypervisor, Dual EqualLogic FS7610, Core networking switches, SOC console, and out-of-band management |
-| **Dynamic Lab Zones** | VLAN-segmented Lab, Honeypot, Tar Pit, DMZ, Management, Core, and Guest access |
-| **LLM-Driven Automation** | Real-time orchestration of VLANs, honeypots, and security responses at millisecond scale |
-| **CI/CD & IaC Pipelines** | Automated VM provisioning, software deployment, patching, and configuration management |
-| **Monitoring & Telemetry** | SELKS IDS, Prometheus metrics, Grafana dashboards, and ELK log aggregation |
-| **Zero-Trust Security** | Compartmentalized VMs, automated threat response, and comprehensive SOC integration |
-| **Portfolio-Ready Demonstration** | Modular, reproducible, and visually documented environment for professional showcase |
+|:------:|:-----------|
+| **Enterprise-Grade Infrastructure** | High-performance servers, storage, and networking provide a professional-grade lab for advanced research and experimentation. |
+| **Segregated Lab Zones** | VLANs create isolated spaces for honeypots, tar pits, DMZs, and management networks, enabling safe and flexible testing. |
+| **AI-Driven Automation** | Large language models orchestrate network, security, and lab operations in real time for rapid, intelligent responses. |
+| **Automated Workflows** | Pipelines streamline VM provisioning, software deployment, and configuration management at scale. |
+| **Full Observability** | Monitoring and dashboards for intrusion detection and log aggregation provide actionable insights across the environment. |
+| **Zero-Trust Security** | Compartmentalized VMs, automated threat response, and SOC integration enforce strict operational security. |
+| **Portfolio-Ready Showcase** | Modular, reproducible, and visually documented environment ideal for demonstrations, research, and professional portfolios. |
+
+
+
 
 ---
 
-## 🗺️ Quick Navigation
+##  Quick Navigation
 
 - [Architecture](Architecture) – Network design, trust zones, and top-level infrastructure  
 - [Hardware](Hardware) – Servers, storage, networking, and SOC devices  
@@ -49,7 +52,7 @@ This wiki provides a guide to EvoSec’s architecture, hardware, software, autom
 
 ---
 
-## 🖥️ EvoSec-Lab Capabilities
+##  EvoSec-Lab Capabilities
 
 - **Virtualization & Lab Testing** – Multi-VM experiments, containerized services, hypervisor snapshots  
 - **Security Research & Honeypots** – Low-interaction honeypots, tar pits, IDS/IPS monitoring, attacker behavior analysis  
@@ -60,7 +63,7 @@ This wiki provides a guide to EvoSec’s architecture, hardware, software, autom
 
 ---
 
-## 🔒 Security First
+##  Security First
 
 EvoSec-Lab implements **multi-layered zero-trust security** with:
 
@@ -71,7 +74,7 @@ EvoSec-Lab implements **multi-layered zero-trust security** with:
 
 ---
 
-## 🤖 LLM-Driven Automation
+##  LLM-Driven Automation
 
 - Real-time VLAN reassignment for VM isolation or testing  
 - Automatic honeypot and tar pit activation  
@@ -80,7 +83,7 @@ EvoSec-Lab implements **multi-layered zero-trust security** with:
 
 ---
 
-## 📊 Observability & Telemetry
+##  Observability & Telemetry
 
 - **Metrics**: CPU, memory, storage I/O, network traffic  
 - **Logging**: Centralized via ELK, alert correlation, and historical trend analysis  
