@@ -1,126 +1,112 @@
-# EvoSec-Lab  
-**Enterprise-Grade Homelab & Secure Research Environment**
+# EvoSec-Lab 🏢 Enterprise Lab & Security Research
 
 <div align="center">
-  <img src="/assets/photos/test2.jpeg" alt="Enterprise Rack Configuration" width="90%" style="border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.25);" />
+  <img src="/assets/photos/test2.jpeg" alt="Enterprise Rack Configuration" width="90%" style="border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.25);"/>
 </div>
 
 ---
 
-## 🔧 Overview
+## 🌟 Welcome to EvoSec-Lab
 
-EvoSec-Lab is a fully documented enterprise-style homelab designed for:
-- Secure systems research  
-- Infrastructure engineering  
-- Automation & DevOps experimentation  
-- Network architecture and monitoring  
-- Virtualization and service orchestration  
+EvoSec-Lab is a **research-grade, portfolio-ready lab environment** designed for:
 
-This wiki provides an end-to-end overview of the hardware, software, security, and architectural decisions behind the environment.
+- **Advanced Security Research** – Honeypots, tar pits, IDS/IPS integration  
+- **Virtualization & Automation** – Multi-hypervisor, containerized services, and IaC pipelines  
+- **Network & Systems Orchestration** – Dynamic VLANs, zero-trust architecture, and real-time LLM-driven automation  
+- **Observability & Telemetry** – Full monitoring, logging, and analytics for experiments and operational insight  
 
----
-
-## 🏗️ Core Pillars
-
-### **1. Enterprise Reliability**
-- Redundant power, cooling, and networking  
-- Server-grade storage arrays  
-- Hardware-accelerated virtualization  
-
-### **2. Production-Style Architecture**
-- Segmented networks  
-- Identity-first security  
-- IaC-driven deployments  
-- Continuous integration & observability  
-
-### **3. Research Flexibility**
-- Safe sandboxing  
-- Multi-VM, multi-cluster testing  
-- Distributed workloads  
-- API and service experimentation  
+This wiki provides a **comprehensive guide** to EvoSec-Lab’s architecture, hardware, software, automation, monitoring, and use cases.
 
 ---
 
-## 🧩 Lab at a Glance
+## 📌 Key Features
 
-| Category            | Summary |
-|--------------------|---------|
-| **Compute**        | Virtualized cluster, enterprise rackmount servers |
-| **Storage**        | Multi-tier storage, RAID-backed arrays, off-site backups |
-| **Networking**     | Layer-2/Layer-3 segmentation, VLANs, firewalls, VPN |
-| **Security**       | Zero-trust model, secrets management, monitoring |
-| **Automation**     | Git-driven workflows, CI/CD pipelines, IaC |
-| **Observability**  | Metrics, logs, traces, dashboards |
-
----
-
-## 📚 Wiki Structure
-
-Below is the full structure of the EvoSec-Lab documentation:
-
-### **1. Architecture Overview**
-High-level environment design, conceptual diagrams, and system maps.
-
-### **2. Hardware Inventory**
-Detailed breakdown of rack components, servers, networking gear, and cabling.
-
-### **3. Software Stack**
-Hypervisors, operating systems, key services, and cluster-level technologies.
-
-### **4. Network Topology**
-VLANs, firewalls, routing strategy, segmentation model, and zero-trust patterns.
-
-### **5. CI/CD & Automation**
-GitHub Actions, pipelines, IaC layout, and system automation strategy.
-
-### **6. Monitoring & Telemetry**
-Metrics, logging, tracing, alerting, dashboarding, and SLO/SLA modeling.
-
-### **7. Security Model**
-IAM structure, secrets management, hardening, detection, and SOC-style design.
-
-### **8. Use Cases**
-Workflows, lab scenarios, research areas, and demonstration projects.
-
-### **9. Roadmap**
-Planned upgrades, future expansions, service objectives.
-
-### **10. Appendix**
-Reference diagrams, schema, glossary, and external links.
+| Feature | Description |
+|---------|-------------|
+| **Enterprise-Grade Hardware** | Dell R710 hypervisor, Dual EqualLogic FS7610, Core networking switches, SOC console, and out-of-band management |
+| **Dynamic Lab Zones** | VLAN-segmented Lab, Honeypot, Tar Pit, DMZ, Management, Core, and Guest access |
+| **LLM-Driven Automation** | Real-time orchestration of VLANs, honeypots, and security responses at millisecond scale |
+| **CI/CD & IaC Pipelines** | Automated VM provisioning, software deployment, patching, and configuration management |
+| **Monitoring & Telemetry** | SELKS IDS, Prometheus metrics, Grafana dashboards, and ELK log aggregation |
+| **Zero-Trust Security** | Compartmentalized VMs, automated threat response, and comprehensive SOC integration |
+| **Portfolio-Ready Demonstration** | Modular, reproducible, and visually documented environment for professional showcase |
 
 ---
 
-## 🧭 Quick Start
-To navigate this wiki:
+## 🗺️ Quick Navigation
 
-1. Start with **Architecture Overview** to understand the full system.
-2. Browse **Hardware** and **Software Stack** for infrastructure details.
-3. Review **Network Topology** for segmentation and security structure.
-4. Use **CI/CD**, **Monitoring**, and **Security** pages to dive into operational workflows.
-
----
-
-## 🛠️ Repo Connection
-This wiki supports the repository by providing:
-- Architectural documentation  
-- Operational guidance  
-- Live system references  
-- Version-controlled documentation  
+- [Architecture](Architecture) – Network design, trust zones, and top-level infrastructure  
+- [Hardware](Hardware) – Servers, storage, networking, and SOC devices  
+- [Software Stack](Software%20Stack) – Hypervisors, OS templates, orchestration, and monitoring tools  
+- [Network Topology](Network%20Topology) – VLANs, traffic flows, and dynamic orchestration  
+- [CI/CD & Automation](CI%2FCD%20%26%20Automation) – Pipelines, IaC, and LLM integration  
+- [Monitoring & Telemetry](Monitoring%20%26%20Telemetry) – Metrics, dashboards, and SOC workflow  
+- [Security Model](Security%20Model) – Zero-trust zones, isolation, and automated security policies  
+- [Use Cases](Use%20Cases) – Real-world applications and portfolio demonstrations  
+- [Roadmap](Roadmap) – Planned enhancements, expansions, and vision  
+- [Appendix](Appendix) – References, scripts, diagrams, and configuration notes  
 
 ---
 
-## 📸 Rack Configuration
-High-resolution images, cabling maps, and system layout provided in `/assets/photos/`.
+## 🖥️ EvoSec-Lab Capabilities
+
+- **Virtualization & Lab Testing** – Multi-VM experiments, containerized services, hypervisor snapshots  
+- **Security Research & Honeypots** – Low-interaction honeypots, tar pits, IDS/IPS monitoring, attacker behavior analysis  
+- **Dynamic Network Orchestration** – Millisecond-scale VLAN shifts and automated containment  
+- **Automation & CI/CD** – LLM-driven event responses, IaC provisioning, and pipeline deployment  
+- **Monitoring & Telemetry** – Real-time dashboards, ELK logging, and metrics-driven alerts  
+- **Portfolio & Educational Demonstration** – Showcases enterprise lab practices and research-grade workflows  
 
 ---
 
-## 🚀 About EvoSec-Lab
-EvoSec-Lab serves as a personal research platform, showcasing:
-- Professional infrastructure design  
-- Industry-aligned engineering practices  
-- Advanced security modeling  
-- Real-world environment simulation  
+## 🔒 Security First
 
-This makes it suitable for portfolio demonstration, hiring, and technical showcase.
+EvoSec-Lab implements **multi-layered zero-trust security** with:
+
+- Segmented VLANs across Lab, Core, DMZ, Management, Honeypot, and Guest zones  
+- LLM agent orchestration for automated threat detection and response  
+- SOC-integrated monitoring and logging with SELKS + Suricata IDS/IPS  
+- Automated containment of suspicious VMs and dynamic traffic isolation  
 
 ---
+
+## 🤖 LLM-Driven Automation
+
+- Real-time VLAN reassignment for VM isolation or testing  
+- Automatic honeypot and tar pit activation  
+- Anomaly detection and event-driven remediation  
+- Integration with CI/CD pipelines for deployment, patching, and configuration updates  
+
+---
+
+## 📊 Observability & Telemetry
+
+- **Metrics**: CPU, memory, storage I/O, network traffic  
+- **Logging**: Centralized via ELK, alert correlation, and historical trend analysis  
+- **Dashboards**: Grafana displays live system health, security events, and automation triggers  
+- **SOC Integration**: Real-time monitoring and analysis of attacks or anomalies  
+
+---
+
+<div align="center">
+  <img src="/assets/photos/diagram.svg" alt="EvoSec-Lab Network Topology" width="80%" style="border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.15);"/>
+</div>
+
+---
+
+## 🚀 Why EvoSec-Lab?
+
+- **Portfolio-Ready** – Demonstrates cutting-edge lab design, automation, and security practices  
+- **Safe Experimentation** – Test attacks and network configurations without risking production  
+- **AI & Automation Integration** – Combines LLM orchestration with traditional IaC pipelines  
+- **Modular & Reproducible** – Fully documented for replication, research, or educational use  
+
+---
+
+> “EvoSec-Lab merges enterprise-grade infrastructure, AI-driven orchestration, and research-ready security in a single, reproducible environment.”
+
+---
+
+### 💡 Get Started
+
+Explore the sections above to **dive deep into the lab’s design, architecture, and use cases**. Whether for professional showcase, research, or teaching, EvoSec-Lab provides a **comprehensive and visually engaging portfolio demonstration**.
