@@ -1,21 +1,22 @@
-# EvoSec-Lab 🏢 Enterprise Lab & Security Research
+<div align="left">
 
-<div align="center">
-  <img src="/assets/photos/test2.jpeg" alt="Enterprise Rack Configuration" width="90%" style="border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.25);"/>
+# EvoSec 
+
+![test2](https://github.com/user-attachments/assets/f6336201-7b27-4220-bf2b-39676c8247c8)
+
 </div>
 
 ---
 
-## 🌟 Welcome to EvoSec-Lab
+## 🌟 Welcome to EvoSec
 
-EvoSec-Lab is a **research-grade, portfolio-ready lab environment** designed for:
+A research-grade cybersecurity lab designed for experimentation, innovation, and operational insight.
 
-- **Advanced Security Research** – Honeypots, tar pits, IDS/IPS integration  
-- **Virtualization & Automation** – Multi-hypervisor, containerized services, and IaC pipelines  
-- **Network & Systems Orchestration** – Dynamic VLANs, zero-trust architecture, and real-time LLM-driven automation  
-- **Observability & Telemetry** – Full monitoring, logging, and analytics for experiments and operational insight  
+EvoSec advances cybersecurity research by uniting honeypots, intrusion detection systems, automated infrastructure, and full-spectrum monitoring into a single, cohesive environment. 
 
-This wiki provides a **comprehensive guide** to EvoSec-Lab’s architecture, hardware, software, automation, monitoring, and use cases.
+It transforms theoretical exploration into practical, real-world applications, providing a versatile platform for experimentation, validation, and innovation in security operations. 
+
+This wiki provides a guide to EvoSec’s architecture, hardware, software, automation, monitoring, and use cases.
 
 ---
 
