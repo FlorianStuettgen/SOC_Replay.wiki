@@ -1,6 +1,4 @@
-# Wiki Page: Home
-
-# EvoSec-Lab Wiki Home
+# EvoSec-Lab
 
 <div align="center">
   <img src="/assets/photos/test2.jpeg" alt="Enterprise Rack Configuration" width="90%" style="border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.25);"/>
@@ -17,33 +15,30 @@
 ---
 
 > [!NOTE]  
-> EvoSec-Lab is engineered with **enterprise-grade precision**. Every component, workflow, and automation process is fully documented.  
-> Sensitive credentials and full network details are **sanitized** to ensure operational security.
+> Engineered with enterprise-grade precision and fully documented hardware, software, and network operations.
+> 
+> All sensitive credentials and full network details are obfuscated or excluded to protect operational security.
 
 ---
 
-## **Welcome**
+<details open>
+<summary><strong>Table of Contents</strong></summary>
 
-EvoSec-Lab is a **fully isolated, production-grade lab environment** designed to simulate real-world enterprise networks, storage, and security operations. It integrates:
+1. [Key Highlights](#key-highlights)  
+2. [Lab Overview & Platform](Lab-Overview)  
+3. [System Architecture & Qubes OS Integration](System-Architecture)  
+4. [Logical Architecture & Zones](Logical-Architecture)  
+5. [Professional Impact](Professional-Impact)  
+6. [100% Solo Operator](Solo-Operator)  
 
-- Enterprise hardware and storage systems  
-- Multi-hypervisor compute and orchestration  
-- Full network segmentation and VLAN architecture  
-- Security operations, SOC monitoring, and IDS/IPS testing  
-- Automation with SaltStack and LLM-driven orchestration
-
-The lab is **100% solo-operated**, demonstrating complete ownership of end-to-end infrastructure, from hardware integration to software deployment, network configuration, and operational automation.
+</details>
 
 ---
 
-## **Visual Overview**
-
-```mermaid
-flowchart LR
-    Rack[Enterprise Rack] --> Compute[Compute Nodes]
-    Rack --> Storage[Storage Cluster]
-    Rack --> Network[Core & Perimeter Network]
-    Rack --> SOC[SOC Node & Monitoring]
-    Compute --> VM[Virtual Workloads & Honeypots]
-    Storage --> VM
-    Network --> VM
+## **Key Highlights**
+- **Enterprise-Grade Simulation** — Hardware and network topology mirror real production environments with realistic workloads.  
+- **Project Controls Workflows** — Formalized processes for planning, monitoring, and documenting IT and network operations.  
+- **Security Experimentation** — Deployment of honeypots, tar pits, and network monitoring for safe adversarial testing.  
+- **Automation & Orchestration** — LLM + SaltStack dynamically manage VM placement, firewall rules, and honeypot activation.  
+- **Isolated Testing Environment** — Fully contained lab for experimentation, mitigating risk to any external or production systems.  
+- **Thorough Documentation** — Diagrams, notes, and procedures ensure repeatability, transparency, and operational clarity.
