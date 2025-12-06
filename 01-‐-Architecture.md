@@ -1,7 +1,6 @@
 # EvoSec-Lab Architecture Overview
 
-![EvoSecArchitecture](https://github.com/user-attachments/assets/366d5d89-00ad-477e-86e2-a587866266d6)
-
+![](diagrams/EvoSecArchitecture.svg)
 
 ---
 
