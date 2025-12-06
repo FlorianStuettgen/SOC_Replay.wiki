@@ -12,7 +12,7 @@ This wiki provides an overview of EvoSec’s architecture, components, and appli
 
 ---
 
-##  Key Features
+##  Key Features 
 
 | Feature | Description |
 |:------:|:-----------|
@@ -104,9 +104,16 @@ SOC integration enables continuous monitoring, advanced threat detection, and pr
 By bringing together data from multiple sources, EvoSec turns raw information into actionable insights, improving operational efficiency and maintaining strong security.
 
 
+
 ---
 
 ##  Why EvoSec?
 
+<div align="left">
+
+![test2](https://github.com/user-attachments/assets/7388aa89-6603-4772-b960-438a4a78339b)
+
 EvoSec combines enterprise-grade infrastructure, AI-driven automation, and security making it ideal for professional research and educational use.
+
+</div>
 
