@@ -40,7 +40,7 @@ This wiki provides an overview of EvoSec’s architecture, components, and appli
    [CI/CD & Automation](CI%2FCD%20%26%20Automation) – Pipelines, IaC, and LLM integration  
    [Monitoring & Telemetry](Monitoring%20%26%20Telemetry) – Metrics, dashboards, and SOC workflow  
    [Security Model](Security%20Model) – Zero-trust zones, isolation, and automated security policies  
-   [Use Cases](Use%20Cases) – Real-world applications and portfolio demonstrations  
+   [Use Cases](Use%20Cases) – Real-world applications and demonstrations  
    [Roadmap](Roadmap) – Planned enhancements, expansions, and vision  
    [Appendix](Appendix) – References, scripts, diagrams, and configuration notes
 
