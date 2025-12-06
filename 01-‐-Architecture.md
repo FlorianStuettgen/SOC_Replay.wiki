@@ -1,7 +1,9 @@
 # EvoSec-Lab Architecture Overview
 
 <div align="center">
-  <img src="/assets/photos/diagram.svg" alt="EvoSec-Lab Architecture Diagram" width="90%" style="border-radius: 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.25);" />
+
+![Uploading diagram.svg…]()
+
 </div>
 
 ---
