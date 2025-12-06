@@ -114,6 +114,4 @@ By bringing together data from multiple sources, EvoSec turns raw information in
 
 EvoSec combines enterprise-grade infrastructure, AI-driven automation, and research-ready security into a single, fully reproducible environment. 
 
-It enables safe experimentation with attacks, network configurations, and defensive strategies while showcasing advanced lab design and practices. 
-
-Modular, documented, and visually engaging, EvoSec-Lab is ideal for professional demonstration, research, and educational use.
+EvoSec-Lab is ideal for professional research and educational use.
