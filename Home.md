@@ -112,6 +112,6 @@ By bringing together data from multiple sources, EvoSec turns raw information in
 
 ##  Why EvoSec?
 
-EvoSec combines enterprise-grade infrastructure, AI-driven automation, and research-ready security into a single, fully reproducible environment. 
+EvoSec combines enterprise-grade infrastructure, AI-driven automation, and security. 
 
 EvoSec-Lab is ideal for professional research and educational use.
