@@ -1,6 +1,6 @@
 <div align="left">
 <img width="452" height="170" alt="ChatGPT Image Dec 5, 2025, 05_22_47 PM" src="https://github.com/user-attachments/assets/c35d9192-3736-40ba-9d59-d2660507c0c2" />
-</div>
+</div> 
 
 ---
 
@@ -108,6 +108,5 @@ By bringing together data from multiple sources, EvoSec turns raw information in
 
 ##  Why EvoSec?
 
-EvoSec combines enterprise-grade infrastructure, AI-driven automation, and security. 
+EvoSec combines enterprise-grade infrastructure, AI-driven automation, and security making it ideal for professional research and educational use.
 
-EvoSec-Lab is ideal for professional research and educational use.
