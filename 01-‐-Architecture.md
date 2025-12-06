@@ -1,10 +1,7 @@
 # EvoSec-Lab Architecture Overview
 
-<div align="center">
+![EvoSecArchitecture](https://github.com/user-attachments/assets/366d5d89-00ad-477e-86e2-a587866266d6)
 
-![Uploading diagram.svg…]()
-
-</div>
 
 ---
 
