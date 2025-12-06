@@ -6,7 +6,7 @@
 
 ---
 
-## 🔹 Architecture Summary
+## Architecture Summary
 
 EvoSec-Lab’s architecture is designed around **modular trust zones, dynamic orchestration, and layered monitoring**, allowing for:
 
@@ -17,20 +17,20 @@ EvoSec-Lab’s architecture is designed around **modular trust zones, dynamic or
 
 ---
 
-## 🏢 Physical Rack & Infrastructure
+## Physical Rack & Infrastructure
 
 | Component | Role | State | Notes |
 |-----------|------|-------|-------|
-| 💻 **Dell R710** | Qubes OS Hypervisor | Active | Hosts app and lab VMs |
-| 💾 **Dual EqualLogic FS7610 + Avid Chassis** | Storage (Proxmox VE) | Active | High-performance iSCSI targets for VMs |
-| 🔀 **Dell X1052P Core Switch** | Core networking | Active | VLAN trunking, L2/L3 switching |
-| 🛡️ **Cisco ASA + SonicWall** | Firewall / Perimeter | Active | IDS/IPS traffic feeds to SOC |
-| 🖧 **OpenGear CM4148 + KVM** | Out-of-Band Management | Ready | Serial-over-LAN, remote console |
-| 👁️ **Panasonic Toughbook (SOC)** | IDS / SOC | Monitoring | SELKS + Suricata, real-time log ingestion |
+| **Dell R710** | Qubes OS Hypervisor | Active | Hosts app and lab VMs |
+| **Dual EqualLogic FS7610 + Avid Chassis** | Storage (Proxmox VE) | Active | High-performance iSCSI targets for VMs |
+| **Dell X1052P Core Switch** | Core networking | Active | VLAN trunking, L2/L3 switching |
+| **Cisco ASA + SonicWall** | Firewall / Perimeter | Active | IDS/IPS traffic feeds to SOC |
+| **OpenGear CM4148 + KVM** | Out-of-Band Management | Ready | Serial-over-LAN, remote console |
+| **Panasonic Toughbook (SOC)** | IDS / SOC | Monitoring | SELKS + Suricata, real-time log ingestion |
 
 ---
 
-## 🖥️ Virtual Infrastructure
+##  Virtual Infrastructure
 
 ### **VLAN 10: App VMs (Lab Zone)**
 - **VM1 & VM2**: Application and services  
@@ -52,7 +52,7 @@ EvoSec-Lab’s architecture is designed around **modular trust zones, dynamic or
 
 ---
 
-## 🔒 Trust Zones
+## Trust Zones
 
 | Zone | Color | Purpose |
 |------|-------|---------|
@@ -65,7 +65,7 @@ EvoSec-Lab’s architecture is designed around **modular trust zones, dynamic or
 
 ---
 
-## 🔗 Traffic Flow Highlights
+## Traffic Flow Highlights
 
 - **Compute → Storage**: R710 hypervisor communicates with EqualLogic for VM storage I/O  
 - **VM → Core Switch**: VLAN traffic flows to central switch for routing and segmentation  
@@ -76,7 +76,7 @@ EvoSec-Lab’s architecture is designed around **modular trust zones, dynamic or
 
 ---
 
-## ⚡ Dynamic Orchestration
+## Dynamic Orchestration
 
 - **VLAN reassignment** at millisecond scale  
 - **LLM-driven triggers** based on real-time events  
@@ -87,7 +87,7 @@ EvoSec-Lab’s architecture is designed around **modular trust zones, dynamic or
 
 ---
 
-## 📝 Rendering the Diagram
+## Rendering the Diagram
 
 - Use the SVG `/assets/diagram.svg` for static pages  
 - For interactive editing, paste the Mermaid code into [Mermaid Live Editor](https://mermaid.live/) or [MermaidCharts.com](https://mermaidcharts.com/)  
