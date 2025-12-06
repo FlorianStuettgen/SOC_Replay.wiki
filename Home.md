@@ -22,7 +22,7 @@ This wiki provides an overview of EvoSec’s architecture, components, and appli
 | **Automated Workflows** | Pipelines streamline VM provisioning, software deployment, and configuration management at scale. |
 | **Full Observability** | Monitoring and dashboards for intrusion detection and log aggregation provide actionable insights across the environment. |
 | **Zero-Trust Security** | Compartmentalized VMs, automated threat response, and SOC integration enforce strict operational security. |
-| **Portfolio-Ready Showcase** | Modular, reproducible, and visually documented environment ideal for demonstrations, research, and professional portfolios. |
+
 
 ---
 
