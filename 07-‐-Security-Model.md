@@ -1,10 +1,10 @@
-# EvoSec-Lab Security Model
+# SOC_Replay Security Model
 
 ---
 
 ## 🛡️ Overview
 
-EvoSec-Lab implements a **multi-layered security model** designed for:
+SOC_Replay implements a **multi-layered security model** designed for:
 
 - Safe experimentation  
 - Research-grade honeypot deployment  
@@ -79,7 +79,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ## ✅ Summary
 
-EvoSec-Lab’s security model achieves:
+SOC_Replay security model achieves:
 
 - Enterprise-grade isolation and compartmentalization  
 - Continuous monitoring and automated threat response  
