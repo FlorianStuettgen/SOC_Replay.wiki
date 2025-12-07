@@ -1,10 +1,10 @@
-# EvoSec-Lab Use Cases
+# SOC_Replay Use Cases
 
 ---
 
 ## 🌟 Overview
 
-EvoSec-Lab is designed to **simulate enterprise-grade environments** while providing flexibility for experimentation. Its use cases span **security research, network testing, virtualization, automation, and educational demonstration**.
+SOC_Replay is designed to **simulate enterprise-grade environments** while providing flexibility for experimentation. Its use cases span **security research, network testing, virtualization, automation, and educational demonstration**.
 
 ---
 
@@ -60,7 +60,7 @@ EvoSec-Lab is designed to **simulate enterprise-grade environments** while provi
 ## 🏗️ Research & Educational Demonstration
 
 - **Portfolio Showcase**: Demonstrate enterprise-grade architecture and automation practices  
-- **Teaching Tool**: Use EvoSec-Lab to educate peers or students about network segmentation, security automation, and CI/CD workflows  
+- **Teaching Tool**: Use SOC_Replay to educate peers or students about network segmentation, security automation, and CI/CD workflows  
 - **Experimentation**: Test new security frameworks, automation strategies, or networking protocols in a controlled environment  
 
 **Example:** Simulate a multi-zone zero-trust network for a classroom demonstration, showing real-time security and orchestration.
@@ -69,7 +69,7 @@ EvoSec-Lab is designed to **simulate enterprise-grade environments** while provi
 
 ## ✅ Summary
 
-EvoSec-Lab provides a **versatile, secure, and highly automated environment** for:
+SOC_Replay provides a **versatile, secure, and highly automated environment** for:
 
 - Security research  
 - Network experimentation  
