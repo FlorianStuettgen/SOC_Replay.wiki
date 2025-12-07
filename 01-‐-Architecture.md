@@ -1,5 +1,6 @@
 
-<img width="452" height="170" alt="EvoSec" src="https://github.com/user-attachments/assets/a563d1a7-bd98-4b9a-9e88-0ea7ff3763c9" />
+<img width="1024" height="373" alt="logo" src="https://github.com/user-attachments/assets/6c12f0a9-dc79-43fc-907a-f03daef435d8" />
+
 
 # The Problem:
 
@@ -14,26 +15,26 @@ Such fidelity is crucial for generating actionable insights that can guide defen
 
 3. **Manual Operations:** Dependence on manual orchestration and interventions slows the pace of experimentation, limiting the ability to evaluate real-time adaptive responses or to automate defense strategies. As a result, the divide between academic experimentation and practical implementation broadens.
 
-# EvoSec:
+# SOC_Replay:
 
-To overcome these challenges, EvoSec was developed as an advanced platform that transcends the shortcomings of traditional testbeds. 
-Providing a multi-layered, dynamically orchestrated, and fully observable research environment, EvoSec enables researchers and practitioners to conduct experiments that emulate the realities of large-scale enterprise systems:
+To overcome these challenges, SOC_Replay was developed as an advanced platform that transcends the shortcomings of traditional testbeds. 
+Providing a multi-layered, dynamically orchestrated, and fully observable research environment, SOC_Replay enables researchers and practitioners to conduct experiments that emulate the realities of large-scale enterprise systems:
 
 - **Threat Simulation and Behavioural Analysis:** The platform facilitates the deployment of multi-stage attacks within controlled environments, offering granular visibility into adversary techniques, lateral movements, and defensive responses. Comprehensive behavioural data collection supports advanced analytics and the design of novel detection methods.
 
-- **Defence Evaluation:** Users can assess artificial intelligence and machine learning models, as well as policy engines, for their effectiveness in detecting, responding to, and adapting to emerging threats in real time. The lab measures detection latency, accuracy, and automated response efficiency to support the advancement of intelligent cybersecurity solutions.
+- **Defence Evaluation:** Users can assess artificial intelligence and machine learning models, as well as policy engines, for their effectiveness in detecting, responding to, and adapting to emerging threats in real time. The lab measures detection latency, accuracy, and automated response efficiency to advance intelligent cybersecurity solutions.
 
-- **Operational Impact Studies:** EvoSec provides capabilities such as real-time VLAN reassignment, virtual machine migration, and dynamic workload isolation, enabling evaluation of security measures' operational effectiveness and resilience under authentic conditions.
+- **Operational Impact Studies:** SOC_Replay provides capabilities such as real-time VLAN reassignment, virtual machine migration, and dynamic workload isolation, enabling evaluation of security measures' operational effectiveness and resilience under authentic conditions.
 
 - **Reproducible Experiments:** Enhanced telemetry, event correlation, and policy enforcement ensure consistent experiment repetition, adhering to scientific standards and validating research outcomes.
 
 ***
 
-EvoSec narrows the divide between academic research labs and realistic enterprise environments, equipping researchers with robust tools for high-fidelity simulation, empirical experimentation, and operational benchmarking, allowing for innovation and expediting progress in cybersecurity solution development.
+SOC_Replay narrows the divide between academic research labs and realistic enterprise environments, equipping researchers with robust tools for high-fidelity simulation, empirical experimentation, and operational benchmarking, allowing for innovation and expediting progress in cybersecurity solution development.
 
 ## Comprehensive Enterprise Emulation for Research
 
-The EvoSec architecture is meticulously designed to provide a secure, adaptable, and fully observable platform tailored for enterprise emulation and cybersecurity experimentation. This innovative architecture is anchored by three foundational pillars: 
+The SOC_Replay architecture is meticulously designed to provide a secure, adaptable, and fully observable platform tailored for enterprise emulation and cybersecurity experimentation. This innovative architecture is anchored by three foundational pillars: 
 
 *  **Modular Trust Zones**, 
 *  **Dynamic Orchestration**
@@ -45,7 +46,7 @@ Working in concert, these elements create an environment that supports rigorous 
 
 ![Modular Trust Zones](https://github.com/user-attachments/assets/bcc13573-9033-4206-a8b4-ddc022b8a429)
 
-A core feature of EvoSec is its **modular trust zone system**, which underpins both security and operational effectiveness. The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
+A core feature of SOC_Replay is its **modular trust zone system**, which underpins both security and operational effectiveness. The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
 
 Administrative workstations are isolated from laboratory virtual machines, while decoy honeypots are positioned in separate network segments to attract and analyse adversarial activity without jeopardizing core systems. This layered approach strengthens the overall security posture and allows for granular control over access, permissions, and monitoring within each zone.
 
@@ -53,7 +54,7 @@ Physical separation is maintained using dedicated hardware, secure VLANs, and co
 
 #### Dynamic Orchestration
 
-EvoSec employs an **automated, event-driven orchestration framework** to manage its infrastructure. This system oversees processes such as VLAN configurations, virtual machine deployment, dynamic network segmentation, and resource allocation. Intelligent policy engines and AI/ML analytics drive orchestration, responding to experimental variables and evolving threat scenarios in real time.
+SOC_Replay employs an **automated, event-driven orchestration framework** to manage its infrastructure. This system oversees processes such as VLAN configurations, virtual machine deployment, dynamic network segmentation, and resource allocation. Intelligent policy engines and AI/ML analytics drive orchestration, responding to experimental variables and evolving threat scenarios in real time.
 
 ![Dynamic Orchestration 2](https://github.com/user-attachments/assets/7ae08033-8c7d-4e08-8ad9-84dc241593a0)
 
@@ -63,7 +64,7 @@ Additionally, the orchestration framework supports scheduled tasks, on-demand sc
 
 #### Layered Monitoring
 
-Comprehensive and continuous monitoring is a cornerstone of EvoSec architecture. Telemetry is collected across all layers—hardware, operating systems, network devices, and application endpoints then fed into an integrated Security Operations Centre (SOC). 
+Comprehensive and continuous monitoring is a cornerstone of SOC_Replay architecture. Telemetry is collected across all layers—hardware, operating systems, network devices, and application endpoints then fed into an integrated Security Operations Centre (SOC). 
 
 Advanced analytics tools process this data to deliver high-resolution insights into system behaviour, user activity, and network traffic.
 
@@ -81,25 +82,25 @@ Layered monitoring enables early detection of anomalies, potential threats, and 
 Strict segmentation and isolation are enforced through dedicated trust zones, network policies, and access controls. Administrative systems, laboratory virtual machines, and honeypots each operate within their own isolated domains, protected by firewalls, VLANs, and authentication mechanisms. This defense-in-depth strategy minimizes the risk of unauthorized access and lateral movement, helping to ensure that even if one segment is breached, the integrity of the overall environment remains intact. Policy enforcement is continuously reviewed and updated to reflect emerging threats and evolving operational requirements, maintaining a proactive security posture.
 
 **Adaptive Workflows:**  
-EvoSec's adaptive workflows are powered by advanced orchestration systems, including large language models and machine learning analytics. These technologies facilitate dynamic adjustment of virtual machine placement, network routing, and experimental parameters. As new threats emerge or research objectives shift, the lab can automatically reconfigure itself to maintain relevance and realism.
+SOC_Replay adaptive workflows are powered by advanced orchestration systems, including large language models and machine learning analytics. These technologies facilitate dynamic adjustment of virtual machine placement, network routing, and experimental parameters. As new threats emerge or research objectives shift, the lab can automatically reconfigure itself to maintain relevance and realism.
 
 **Full Observability:**  
 The architecture integrates comprehensive logging, telemetry pipelines, and performance metrics at every layer. All activity, whether benign or malicious, is captured and indexed for analysis. This full-spectrum observability ensures that experiments can be reproduced precisely and that actionable intelligence is generated to inform future research and operational decisions. Collected data is stored securely and made accessible to authorized users for real-time monitoring, historical analysis, and compliance reporting.
 
 **Automated Remediation:**  
-EvoSec utilizes policy engines and orchestration utilities to enable rapid, autonomous responses to anomalies and simulated security breaches. Automated remediation workflows can isolate affected systems, restore configurations, and generate alerts without human intervention. This capability enhances the lab’s security posture, ensuring operational integrity even during high-risk experiments. Automated playbooks and incident response templates are regularly updated to reflect best practices and lessons learned from previous tests, further strengthening the lab’s resilience.
+SOC_Replay utilizes policy engines and orchestration utilities to enable rapid, autonomous responses to anomalies and simulated security breaches. Automated remediation workflows can isolate affected systems, restore configurations, and generate alerts without human intervention. This capability enhances the lab’s security posture, ensuring operational integrity even during high-risk experiments. Automated playbooks and incident response templates are regularly updated to reflect best practices and lessons learned from previous tests, further strengthening the lab’s resilience.
 
 **Scalability:**  
-The infrastructure is engineered for seamless scalability, allowing integration or removal of both physical and virtual components as research requirements evolve. Expansion is possible without interrupting ongoing experiments, supporting continuous innovation and growth. Whether scaling up for larger test scenarios or downsizing for focused research, EvoSec provides the flexibility needed to meet diverse operational and experimental needs.
+The infrastructure is engineered for seamless scalability, allowing integration or removal of both physical and virtual components as research requirements evolve. Expansion is possible without interrupting ongoing experiments, supporting continuous innovation and growth. Whether scaling up for larger test scenarios or downsizing for focused research, SOC_Replay provides the flexibility needed to meet diverse operational and experimental needs.
 
   
-EvoSec’s architectural framework delivers a secure, adaptive, and observable environment for enterprise emulation. Its modular design, dynamic orchestration, and comprehensive monitoring capabilities support the development and validation of advanced security strategies, making it a valuable asset for researchers and practitioners in the cybersecurity field.
+SOC_Replay's architectural framework delivers a secure, adaptive, and observable environment for enterprise emulation. Its modular design, dynamic orchestration, and comprehensive monitoring capabilities support the development and validation of advanced security strategies, making it a valuable asset for researchers and practitioners in the cybersecurity field.
 
 ---
 
 ## Physical Infrastructure
 
-EvoSec’s physical infrastructure forms the **backbone of enterprise emulation**, delivering high-performance compute, storage, and networking capabilities while ensuring redundancy, resilience, and modular growth.
+SOC_Replay's physical infrastructure forms the **backbone of enterprise emulation**, delivering high-performance compute, storage, and networking capabilities while ensuring redundancy, resilience, and modular growth.
 
 | Component | Function | Description |
 |-----------|----------|-------------|
@@ -126,7 +127,7 @@ The virtual layer abstracts physical resources into **dynamic, isolated environm
 
 ### 4.2 Honeypot VMs (VLAN 20)
 - **Purpose:** Trap and analyze adversary behaviors, lateral movements, and intrusion tactics.
-- **Capabilities:** Detailed logging, simulated services, telemetry integration with SOC.
+- **Capabilities:** Detailed logging, simulated services, and telemetry integration with SOC.
 - **Security:** Fully isolated; decoupled from core operations.
 
 ### 4.3 Tar Pit VMs (VLAN 30)
@@ -176,7 +177,7 @@ All logs, metrics, and network traffic are correlated centrally in the SOC, prov
 
 ##  Dynamic Orchestration
 
-EvoSec supports **real-time, AI-driven orchestration**:
+SOC_Replay supports **real-time, AI-driven orchestration**:
 
 - **VLAN Reassignment:** Millisecond-scale network adjustments triggered by policy engines or AI/ML analysis.  
 - **VM Migration:** Live movement of workloads to balance performance, isolate threats, or optimize experiments.  
