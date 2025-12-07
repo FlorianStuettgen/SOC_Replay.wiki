@@ -1,4 +1,4 @@
-# EvoSec-Lab Software Stack
+# SOC_Replay Software Stack
 
 ---
 
@@ -67,7 +67,7 @@
 
 ## ✅ Summary
 
-The software stack in EvoSec-Lab emphasizes:
+The software stack in SOC_Replay emphasizes:
 
 - **Security & isolation** via Qubes OS and network segmentation  
 - **High flexibility** with Proxmox, Docker, and containerized services  
