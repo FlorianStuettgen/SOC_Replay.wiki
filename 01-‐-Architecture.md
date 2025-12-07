@@ -14,7 +14,7 @@ Such fidelity is crucial for generating actionable insights that can guide defen
 
 3. **Manual Operations:** Dependence on manual orchestration and interventions slows the pace of experimentation, limiting the ability to evaluate real-time adaptive responses or to automate defense strategies. As a result, the divide between academic experimentation and practical implementation broadens.
 
-# The Solution:
+# The EvoSec Solution:
 
 To overcome these challenges, EvoSec was developed as an advanced platform that transcends the shortcomings of traditional testbeds. 
 Providing a multi-layered, dynamically orchestrated, and fully observable research environment, EvoSec enables researchers and practitioners to conduct experiments that emulate the realities of large-scale enterprise systems:
