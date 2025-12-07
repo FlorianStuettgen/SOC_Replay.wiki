@@ -44,8 +44,6 @@ Working in concert, these elements create an environment that supports rigorous 
 
 #### Modular Trust Zones
 
-![Modular Trust Zones](https://github.com/user-attachments/assets/bcc13573-9033-4206-a8b4-ddc022b8a429)
-
 A core feature of SOC_Replay is its **modular trust zone system**, which underpins both security and operational effectiveness. The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
 
 Administrative workstations are isolated from laboratory virtual machines, while decoy honeypots are positioned in separate network segments to attract and analyse adversarial activity without jeopardizing core systems. This layered approach strengthens the overall security posture and allows for granular control over access, permissions, and monitoring within each zone.
