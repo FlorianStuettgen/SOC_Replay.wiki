@@ -17,7 +17,7 @@ Such fidelity is crucial for generating actionable insights that can guide defen
 # The Solution:
 
 To overcome these challenges, EvoSec was developed as an advanced platform that transcends the shortcomings of traditional testbeds. 
-By providing a multi-layered, dynamically orchestrated, and fully observable research environment, EvoSec enables researchers and practitioners to conduct experiments that emulate the realities of large-scale enterprise systems:
+Providing a multi-layered, dynamically orchestrated, and fully observable research environment, EvoSec enables researchers and practitioners to conduct experiments that emulate the realities of large-scale enterprise systems:
 
 - **Threat Simulation and Behavioural Analysis:** The platform facilitates the deployment of multi-stage attacks within controlled environments, offering granular visibility into adversary techniques, lateral movements, and defensive responses. Comprehensive behavioural data collection supports advanced analytics and the design of novel detection methods.
 
@@ -27,17 +27,23 @@ By providing a multi-layered, dynamically orchestrated, and fully observable res
 
 - **Reproducible Experiments:** Enhanced telemetry, event correlation, and policy enforcement ensure consistent experiment repetition, adhering to scientific standards and validating research outcomes.
 
-
 ***
-
 
 EvoSec narrows the divide between academic research labs and realistic enterprise environments, equipping researchers with robust tools for high-fidelity simulation, empirical experimentation, and operational benchmarking, allowing for innovation and expediting progress in cybersecurity solution development.
 
-## Comprehensive Enterprise Emulation for Security Research
+## Comprehensive Enterprise Emulation for Research
 
-The EvoSec architecture is meticulously designed to provide a secure, adaptable, and fully observable platform tailored for enterprise emulation and cybersecurity experimentation. This innovative architecture is anchored by three foundational pillars: **Modular Trust Zones**, **Dynamic Orchestration**, and **Layered Monitoring**. Working in concert, these elements create an environment that supports rigorous testing, realistic operational simulation, and advanced threat response capabilities.
+The EvoSec architecture is meticulously designed to provide a secure, adaptable, and fully observable platform tailored for enterprise emulation and cybersecurity experimentation. This innovative architecture is anchored by three foundational pillars: 
+
+*  **Modular Trust Zones**, 
+*  **Dynamic Orchestration**
+*  **Layered Monitoring**. 
+
+Working in concert, these elements create an environment that supports rigorous testing, realistic operational simulation, and advanced threat response capabilities.
 
 #### Modular Trust Zones
+
+![Modular Trust Zones](https://github.com/user-attachments/assets/bcc13573-9033-4206-a8b4-ddc022b8a429)
 
 A core feature of EvoSec is its **modular trust zone system**, which underpins both security and operational effectiveness. The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
 
@@ -49,13 +55,19 @@ Physical separation is maintained using dedicated hardware, secure VLANs, and co
 
 EvoSec employs an **automated, event-driven orchestration framework** to manage its infrastructure. This system oversees processes such as VLAN configurations, virtual machine deployment, dynamic network segmentation, and resource allocation. Intelligent policy engines and AI/ML analytics drive orchestration, responding to experimental variables and evolving threat scenarios in real time.
 
+![Dynamic Orchestration 2](https://github.com/user-attachments/assets/7ae08033-8c7d-4e08-8ad9-84dc241593a0)
+
 When a new experiment is initiated, the orchestration layer automatically provisions the necessary virtual machines, configures network routes, and enforces security policies tailored to the specific scenario. Event-driven automation enables replication of complex enterprise environments and swift reaction to changing conditions. This flexibility is essential for simulating realistic attack paths, testing defensive strategies, and evaluating security controls under various operational constraints.
 
 Additionally, the orchestration framework supports scheduled tasks, on-demand scaling, and automated rollback procedures, ensuring environmental stability and responsiveness throughout experimentation.
 
 #### Layered Monitoring
 
-Comprehensive and continuous monitoring is a cornerstone of EvoSec architecture. Telemetry is collected across all layers—hardware, operating systems, network devices, and application endpoints—and fed into an integrated Security Operations Centre (SOC). Advanced analytics tools process this data to deliver high-resolution insights into system behaviour, user activity, and network traffic.
+Comprehensive and continuous monitoring is a cornerstone of EvoSec architecture. Telemetry is collected across all layers—hardware, operating systems, network devices, and application endpoints then fed into an integrated Security Operations Centre (SOC). 
+
+Advanced analytics tools process this data to deliver high-resolution insights into system behaviour, user activity, and network traffic.
+
+![Untitled](https://github.com/user-attachments/assets/b38c6cfc-6e67-4fc2-84e6-99ea3ac2f054)
 
 Layered monitoring enables early detection of anomalies, potential threats, and performance bottlenecks. Real-time alerting mechanisms allow security analysts to respond rapidly to incidents, while detailed audit logs and forensic data support post-event investigations. Robust observability ensures that test conditions are reproducible and that experimental outcomes are backed by reliable evidence, enhancing the credibility of research findings.
 
