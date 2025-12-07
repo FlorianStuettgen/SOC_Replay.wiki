@@ -46,9 +46,6 @@ Working in concert, these elements create an environment that supports rigorous 
 
 A core feature of SOC_Replay is its **modular trust zone system**, which underpins both security and operational effectiveness. The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
 
-<img width="1161" height="857" alt="24c22a5ou5501" src="https://github.com/user-attachments/assets/9e4e5ca7-f849-4774-ad24-7ed4047e3f3e" />
-
-
 Administrative workstations are isolated from laboratory virtual machines, while decoy honeypots are positioned in separate network segments to attract and analyse adversarial activity without jeopardizing core systems. This layered approach strengthens the overall security posture and allows for granular control over access, permissions, and monitoring within each zone.
 
 Physical separation is maintained using dedicated hardware, secure VLANs, and controlled access points. Logical separation leverages software-defined networking and strict firewall rules. Combined, these measures form a robust containment strategy that ensures even sophisticated attacks cannot traverse the environment unchecked.
@@ -81,6 +78,9 @@ Layered monitoring enables early detection of anomalies, potential threats, and 
 
 **Segmentation and Isolation:**  
 Strict segmentation and isolation are enforced through dedicated trust zones, network policies, and access controls. Administrative systems, laboratory virtual machines, and honeypots each operate within their own isolated domains, protected by firewalls, VLANs, and authentication mechanisms. This defense-in-depth strategy minimizes the risk of unauthorized access and lateral movement, helping to ensure that even if one segment is breached, the integrity of the overall environment remains intact. Policy enforcement is continuously reviewed and updated to reflect emerging threats and evolving operational requirements, maintaining a proactive security posture.
+
+<img width="1161" height="857" alt="24c22a5ou5501" src="https://github.com/user-attachments/assets/9e4e5ca7-f849-4774-ad24-7ed4047e3f3e" />
+
 
 **Adaptive Workflows:**  
 SOC_Replay adaptive workflows are powered by advanced orchestration systems, including large language models and machine learning analytics. These technologies facilitate dynamic adjustment of virtual machine placement, network routing, and experimental parameters. As new threats emerge or research objectives shift, the lab can automatically reconfigure itself to maintain relevance and realism.
