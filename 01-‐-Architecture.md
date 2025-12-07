@@ -82,6 +82,7 @@ Strict segmentation and isolation are enforced through dedicated trust zones, ne
 <img width="1161" height="857" alt="24c22a5ou5501" src="https://github.com/user-attachments/assets/9e4e5ca7-f849-4774-ad24-7ed4047e3f3e" />
 
 
+
 **Adaptive Workflows:**  
 SOC_Replay adaptive workflows are powered by advanced orchestration systems, including large language models and machine learning analytics. These technologies facilitate dynamic adjustment of virtual machine placement, network routing, and experimental parameters. As new threats emerge or research objectives shift, the lab can automatically reconfigure itself to maintain relevance and realism.
 
