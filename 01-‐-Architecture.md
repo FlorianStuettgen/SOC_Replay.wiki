@@ -1,6 +1,6 @@
 # EvoSec-Lab Architecture Overview
 
-![](https://github.com/FlorianStuettgen/EvoSec/blob/cba2cbc8484b29a52ae54340da86bced064acd70/diagrams/EvoSecArchitecture.svg)
+![](https://github.com/FlorianStuettgen/EvoSec/blob/db8068b8dacc535fb795c2ee819e03ac0592853a/diagrams/EvoSecArchitecture.svg)
 
 ---
 
