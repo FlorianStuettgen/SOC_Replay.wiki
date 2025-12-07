@@ -1,4 +1,4 @@
-# EvoSec-Lab Architecture Overview
+# EvoSec Architecture 
 
 ---
 
