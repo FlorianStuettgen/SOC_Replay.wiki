@@ -1,175 +1,149 @@
+
 <img width="452" height="170" alt="EvoSec" src="https://github.com/user-attachments/assets/a563d1a7-bd98-4b9a-9e88-0ea7ff3763c9" />
 
-# The Problem
+# The Problem:
 
-Cybersecurity experimentation is becoming increasingly vital as enterprise networks grow more complex and are exposed to continually evolving threats.  
-To address the requirements of contemporary research and operational testing, experimental environments must accurately emulate enterprise systems by capturing their technical structure, intricate operational constraints, segmented trust zones, and layered security protocols, as in real-world deployments.  
+Cybersecurity experimentation is becoming increasingly vital as enterprise networks grow more complex and are exposed to continually evolving threats. 
+To address the requirements of contemporary research and operational testing, experimental environments must accurately emulate enterprise systems by capturing their technical structure, intricate operational constraints, segmented trust zones, and layered security protocols, as in real-world deployments. 
 
-Such fidelity is crucial for generating actionable insights that can guide defensive strategies and inform policy decisions, yet despite this, **critical limitations** persist:
+Such fidelity is crucial for generating actionable insights that can guide defensive strategies and inform policy decisions, yet despite this, **several critical limitations** persist:
 
-1. **Static and Limited Configurations** – Traditional testbeds typically utilize fixed network configurations and static workloads, which fail to replicate the dynamic nature and unpredictability inherent in enterprise settings. This shortfall constrains the modelling of adaptive attack methods and evolving defense mechanisms, ultimately hindering the development and assessment of robust security technologies.
+1. **Static and Limited Configurations:** Traditional testbeds typically utilize fixed network configurations and static workloads, which fail to replicate the dynamic nature and unpredictability inherent in enterprise settings. This shortfall constrains the modelling of adaptive attack methods and evolving defense mechanisms, ultimately hindering the development and assessment of robust security technologies.
 
-2. **Limited Observability** – Data acquisition within legacy labs often remains fragmented or insufficient. The absence of comprehensive telemetry reduces analytical rigor, impairs reproducibility, and undermines the reliability of conclusions regarding attack vectors or defensive effectiveness.
+2. **Limited Observability:** Data acquisition within legacy labs often remains fragmented or insufficient. The absence of comprehensive telemetry reduces analytical rigor, impairs reproducibility, and undermines the reliability of conclusions regarding attack vectors or defensive effectiveness.
 
-3. **Manual Operations** – Dependence on manual orchestration and interventions slows the pace of experimentation, limiting the ability to evaluate real-time adaptive responses or to automate defense strategies. As a result, the divide between academic experimentation and practical implementation broadens.
+3. **Manual Operations:** Dependence on manual orchestration and interventions slows the pace of experimentation, limiting the ability to evaluate real-time adaptive responses or to automate defense strategies. As a result, the divide between academic experimentation and practical implementation broadens.
 
----
+# The Solution:
 
-# The Solution
+To overcome these challenges, EvoSec was developed as an advanced platform that transcends the shortcomings of traditional testbeds. 
+Providing a multi-layered, dynamically orchestrated, and fully observable research environment, EvoSec enables researchers and practitioners to conduct experiments that emulate the realities of large-scale enterprise systems:
 
-To overcome these challenges, EvoSec was developed as an advanced platform that transcends the shortcomings of traditional testbeds.  
-Providing a multi-layered, dynamically orchestrated, and fully observable research environment, EvoSec enables researchers and practitioners to conduct experiments that emulate the realities of large-scale enterprise systems.
+- **Threat Simulation and Behavioural Analysis:** The platform facilitates the deployment of multi-stage attacks within controlled environments, offering granular visibility into adversary techniques, lateral movements, and defensive responses. Comprehensive behavioural data collection supports advanced analytics and the design of novel detection methods.
 
-### Key Capabilities
+- **Defence Evaluation:** Users can assess artificial intelligence and machine learning models, as well as policy engines, for their effectiveness in detecting, responding to, and adapting to emerging threats in real time. The lab measures detection latency, accuracy, and automated response efficiency to support the advancement of intelligent cybersecurity solutions.
 
-- **Threat Simulation and Behavioural Analysis** – The platform facilitates the deployment of multi-stage attacks within controlled environments, offering granular visibility into adversary techniques, lateral movements, and defensive responses. Comprehensive behavioural data collection supports advanced analytics and the design of novel detection methods.
+- **Operational Impact Studies:** EvoSec provides capabilities such as real-time VLAN reassignment, virtual machine migration, and dynamic workload isolation, enabling evaluation of security measures' operational effectiveness and resilience under authentic conditions.
 
-- **Defence Evaluation** – Users can assess artificial intelligence and machine learning models, as well as policy engines, for their effectiveness in detecting, responding to, and adapting to emerging threats in real time. The lab measures detection latency, accuracy, and automated response efficiency to support the advancement of intelligent cybersecurity solutions.
+- **Reproducible Experiments:** Enhanced telemetry, event correlation, and policy enforcement ensure consistent experiment repetition, adhering to scientific standards and validating research outcomes.
 
-- **Operational Impact Studies** – EvoSec provides capabilities such as real-time VLAN reassignment, virtual machine migration, and dynamic workload isolation, enabling evaluation of security measures' operational effectiveness and resilience under authentic conditions.
-
-- **Reproducible Experiments** – Enhanced telemetry, event correlation, and policy enforcement ensure consistent experiment repetition, adhering to scientific standards and validating research outcomes.
-
----
+***
 
 EvoSec narrows the divide between academic research labs and realistic enterprise environments, equipping researchers with robust tools for high-fidelity simulation, empirical experimentation, and operational benchmarking, allowing for innovation and expediting progress in cybersecurity solution development.
 
----
+## Comprehensive Enterprise Emulation for Research
 
-# Comprehensive Enterprise Emulation for Research
+The EvoSec architecture is meticulously designed to provide a secure, adaptable, and fully observable platform tailored for enterprise emulation and cybersecurity experimentation. This innovative architecture is anchored by three foundational pillars: 
 
-The EvoSec architecture is meticulously designed to provide a secure, adaptable, and fully observable platform tailored for enterprise emulation and cybersecurity experimentation.  
-This innovative architecture is anchored by three foundational pillars:
-
-1. **Modular Trust Zones**  
-2. **Dynamic Orchestration**  
-3. **Layered Monitoring**
+*  **Modular Trust Zones**, 
+*  **Dynamic Orchestration**
+*  **Layered Monitoring**. 
 
 Working in concert, these elements create an environment that supports rigorous testing, realistic operational simulation, and advanced threat response capabilities.
 
----
-
-## Modular Trust Zones
+#### Modular Trust Zones
 
 ![Modular Trust Zones](https://github.com/user-attachments/assets/bcc13573-9033-4206-a8b4-ddc022b8a429)
 
-A core feature of EvoSec is its **modular trust zone system**, which underpins both security and operational effectiveness.  
-The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
+A core feature of EvoSec is its **modular trust zone system**, which underpins both security and operational effectiveness. The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
 
-Physical separation is maintained using dedicated hardware, secure VLANs, and controlled access points. Logical separation leverages software-defined networking and strict firewall rules. Combined, these measures form a robust containment strategy.
+Administrative workstations are isolated from laboratory virtual machines, while decoy honeypots are positioned in separate network segments to attract and analyse adversarial activity without jeopardizing core systems. This layered approach strengthens the overall security posture and allows for granular control over access, permissions, and monitoring within each zone.
 
----
+Physical separation is maintained using dedicated hardware, secure VLANs, and controlled access points. Logical separation leverages software-defined networking and strict firewall rules. Combined, these measures form a robust containment strategy that ensures even sophisticated attacks cannot traverse the environment unchecked.
 
-## Dynamic Orchestration
+#### Dynamic Orchestration
 
-EvoSec employs an **automated, event-driven orchestration framework** to manage its infrastructure. This system oversees VLAN configurations, virtual machine deployment, dynamic network segmentation, and resource allocation. Intelligent policy engines and AI/ML analytics drive orchestration, responding to experimental variables and evolving threat scenarios in real time.
+EvoSec employs an **automated, event-driven orchestration framework** to manage its infrastructure. This system oversees processes such as VLAN configurations, virtual machine deployment, dynamic network segmentation, and resource allocation. Intelligent policy engines and AI/ML analytics drive orchestration, responding to experimental variables and evolving threat scenarios in real time.
 
-![Dynamic Orchestration](https://github.com/user-attachments/assets/7ae08033-8c7d-4e08-8ad9-84dc241593a0)
+![Dynamic Orchestration 2](https://github.com/user-attachments/assets/7ae08033-8c7d-4e08-8ad9-84dc241593a0)
 
-Key capabilities include:
+When a new experiment is initiated, the orchestration layer automatically provisions the necessary virtual machines, configures network routes, and enforces security policies tailored to the specific scenario. Event-driven automation enables replication of complex enterprise environments and swift reaction to changing conditions. This flexibility is essential for simulating realistic attack paths, testing defensive strategies, and evaluating security controls under various operational constraints.
 
-- Automatic provisioning of VMs and network routes for new experiments  
-- Event-driven adaptation to simulate realistic attack paths  
-- Scheduled tasks, on-demand scaling, and automated rollback procedures  
+Additionally, the orchestration framework supports scheduled tasks, on-demand scaling, and automated rollback procedures, ensuring environmental stability and responsiveness throughout experimentation.
 
----
+#### Layered Monitoring
 
-## Layered Monitoring
+Comprehensive and continuous monitoring is a cornerstone of EvoSec architecture. Telemetry is collected across all layers—hardware, operating systems, network devices, and application endpoints then fed into an integrated Security Operations Centre (SOC). 
 
-Comprehensive and continuous monitoring is a cornerstone of EvoSec architecture. Telemetry is collected across all layers—hardware, operating systems, network devices, and application endpoints—and fed into an integrated Security Operations Centre (SOC).
+Advanced analytics tools process this data to deliver high-resolution insights into system behaviour, user activity, and network traffic.
 
-![Layered Monitoring](https://github.com/user-attachments/assets/b38c6cfc-6e67-4fc2-84e6-99ea3ac2f054)
+![Untitled](https://github.com/user-attachments/assets/b38c6cfc-6e67-4fc2-84e6-99ea3ac2f054)
 
-Layered monitoring enables early detection of anomalies, potential threats, and performance bottlenecks. Real-time alerting mechanisms allow security analysts to respond rapidly, while detailed audit logs and forensic data support post-event investigations. Robust observability ensures reproducible test conditions and credible experimental outcomes.
+Layered monitoring enables early detection of anomalies, potential threats, and performance bottlenecks. Real-time alerting mechanisms allow security analysts to respond rapidly to incidents, while detailed audit logs and forensic data support post-event investigations. Robust observability ensures that test conditions are reproducible and that experimental outcomes are backed by reliable evidence, enhancing the credibility of research findings.
 
----
 
-# Core Design Principles
+***
 
-### Segmentation and Isolation
 
-![Segmentation](https://github.com/user-attachments/assets/dedf0628-7c9b-4948-b621-b520de643631)
+#### Core Design Principles
 
-Strict segmentation and isolation are enforced through dedicated trust zones, network policies, and access controls. Administrative systems, laboratory virtual machines, and honeypots each operate within their own isolated domains, protected by firewalls, VLANs, and authentication mechanisms. This defense-in-depth strategy minimizes the risk of unauthorized access and lateral movement.
+**Segmentation and Isolation:**  
+Strict segmentation and isolation are enforced through dedicated trust zones, network policies, and access controls. Administrative systems, laboratory virtual machines, and honeypots each operate within their own isolated domains, protected by firewalls, VLANs, and authentication mechanisms. This defense-in-depth strategy minimizes the risk of unauthorized access and lateral movement, helping to ensure that even if one segment is breached, the integrity of the overall environment remains intact. Policy enforcement is continuously reviewed and updated to reflect emerging threats and evolving operational requirements, maintaining a proactive security posture.
 
----
+**Adaptive Workflows:**  
+EvoSec's adaptive workflows are powered by advanced orchestration systems, including large language models and machine learning analytics. These technologies facilitate dynamic adjustment of virtual machine placement, network routing, and experimental parameters. As new threats emerge or research objectives shift, the lab can automatically reconfigure itself to maintain relevance and realism.
 
-### Adaptive Workflows
+**Full Observability:**  
+The architecture integrates comprehensive logging, telemetry pipelines, and performance metrics at every layer. All activity, whether benign or malicious, is captured and indexed for analysis. This full-spectrum observability ensures that experiments can be reproduced precisely and that actionable intelligence is generated to inform future research and operational decisions. Collected data is stored securely and made accessible to authorized users for real-time monitoring, historical analysis, and compliance reporting.
 
-![Adaptive Workflows](https://github.com/user-attachments/assets/f5aea590-03e1-42dd-9336-2a5c5c965fa3)
+**Automated Remediation:**  
+EvoSec utilizes policy engines and orchestration utilities to enable rapid, autonomous responses to anomalies and simulated security breaches. Automated remediation workflows can isolate affected systems, restore configurations, and generate alerts without human intervention. This capability enhances the lab’s security posture, ensuring operational integrity even during high-risk experiments. Automated playbooks and incident response templates are regularly updated to reflect best practices and lessons learned from previous tests, further strengthening the lab’s resilience.
 
-EvoSec's adaptive workflows are powered by advanced orchestration systems, including AI/ML analytics. These technologies facilitate dynamic adjustment of VM placement, network routing, and experimental parameters.
+**Scalability:**  
+The infrastructure is engineered for seamless scalability, allowing integration or removal of both physical and virtual components as research requirements evolve. Expansion is possible without interrupting ongoing experiments, supporting continuous innovation and growth. Whether scaling up for larger test scenarios or downsizing for focused research, EvoSec provides the flexibility needed to meet diverse operational and experimental needs.
 
----
-
-### Full Observability
-
-![Full Observability](https://github.com/user-attachments/assets/5bda52f4-aaec-406d-9a2f-758969d4a14d)
-
-Comprehensive logging, telemetry pipelines, and performance metrics at every layer ensure that experiments can be precisely reproduced and actionable intelligence generated. Collected data is stored securely and accessible to authorized users for monitoring, analysis, and compliance reporting.
+**Conclusion:**  
+In summary, EvoSec’s architectural framework delivers a secure, adaptive, and observable environment for enterprise emulation. Its modular design, dynamic orchestration, and comprehensive monitoring capabilities support the development and validation of advanced security strategies, making it a valuable asset for researchers and practitioners in the cybersecurity field.
 
 ---
 
-### Automated Remediation
+## Physical Infrastructure
 
-![Automated Remediation](https://github.com/user-attachments/assets/f7cc3f21-511b-4dc9-8f05-e1de029c7373)
-
-Policy engines and orchestration utilities enable rapid, autonomous responses to anomalies and simulated breaches, ensuring operational integrity even during high-risk experiments. Playbooks and templates are regularly updated to reflect best practices.
-
----
-
-### Scalability
-
-![Scalability](https://github.com/user-attachments/assets/3c481510-a52f-4130-a6de-00990eb1453d)
-
-EvoSec's infrastructure supports seamless scalability, allowing physical and virtual components to be integrated or removed without interrupting ongoing experiments.
-
----
-
-# Physical Infrastructure
-
-EvoSec’s physical infrastructure forms the **backbone of enterprise emulation**, delivering high-performance compute, storage, and networking capabilities with redundancy and modular growth.
+EvoSec’s physical infrastructure forms the **backbone of enterprise emulation**, delivering high-performance compute, storage, and networking capabilities while ensuring redundancy, resilience, and modular growth.
 
 | Component | Function | Description |
 |-----------|----------|-------------|
 | Dell R710 Hypervisor | Compute | Hosts all laboratory, application, and decoy virtual machines; supports live migration and snapshots |
-| Dual EqualLogic FS7610 Storage | Storage | Enterprise-grade iSCSI storage with redundancy and high throughput |
+| Dual EqualLogic FS7610 Storage | Storage | Provides enterprise-grade iSCSI storage with redundancy and high throughput |
 | Dell X1052P Core Switch | Networking | Manages VLANs, L2/L3 routing, and dynamic network segmentation |
-| Cisco ASA + SonicWall | Firewall | Perimeter defense, IDS/IPS enforcement, SOC log forwarding |
+| Cisco ASA + SonicWall | Firewall | Provides perimeter defense, IDS/IPS enforcement, and SOC log forwarding |
 | OpenGear CM4148 + KVM | OOB Management | Secure serial-over-LAN remote access to all physical components |
 | Panasonic Toughbook (SOC) | SOC / Monitoring | Hosts SELKS and Suricata; collects telemetry and analyzes all zone traffic |
 
-**Design Considerations:** Reliability, modularity, and enterprise fidelity, with redundancy to mitigate single points of failure.
+**Design Considerations:**  
+Physical components are chosen for **reliability, modularity, and enterprise fidelity**, enabling realistic workload simulations without jeopardizing operational stability. Redundancy is incorporated in both storage and networking layers to mitigate single points of failure.
 
 ---
 
-# Virtual Infrastructure
+## Virtual Infrastructure
 
-The virtual layer abstracts physical resources into **dynamic, isolated environments**, enabling fine-grained experiment control.
+The virtual layer abstracts physical resources into **dynamic, isolated environments**, enabling fine-grained control over experiments and security testing.
 
-### Lab VMs (VLAN 10)
-- **Purpose:** Application workloads, multi-service testing, scenario modeling  
-- **Capabilities:** Multi-OS support, orchestration, snapshots, live migration  
-- **Security:** Isolated from administrative and honeypot zones
+### 4.1 Lab VMs (VLAN 10)
+- **Purpose:** Simulation of application workloads, multi-service testing, and operational scenario modeling.
+- **Capabilities:** Multi-OS support, service orchestration, snapshotting, and live migration.
+- **Security:** Isolated from administrative and honeypot zones.
 
-### Honeypot VMs (VLAN 20)
-- **Purpose:** Trap and analyze adversary behaviors  
-- **Capabilities:** Logging, simulated services, telemetry integration with SOC  
-- **Security:** Fully isolated
+### 4.2 Honeypot VMs (VLAN 20)
+- **Purpose:** Trap and analyze adversary behaviors, lateral movements, and intrusion tactics.
+- **Capabilities:** Detailed logging, simulated services, telemetry integration with SOC.
+- **Security:** Fully isolated; decoupled from core operations.
 
-### Tar Pit VMs (VLAN 30)
-- **Purpose:** Slow attacker progression and study persistence  
-- **Capabilities:** Adaptive network throttling, event-driven isolation, telemetry  
-- **Security:** Segregated from production and lab networks
+### 4.3 Tar Pit VMs (VLAN 30)
+- **Purpose:** Slow attacker progression, study persistence, and analyze reaction to latency.
+- **Capabilities:** Adaptive network throttling, event-driven isolation, detailed telemetry.
+- **Security:** Segregated from production and lab networks.
 
-### LLM Orchestration Plane
-- **Purpose:** Central control of telemetry, VLAN reassignment, VM orchestration, automated remediation  
-- **Capabilities:** AI/ML detection, policy enforcement, dynamic workflow adjustment  
-- **Security:** Privileged access, isolated from direct experimentation traffic
+### 4.4 LLM Orchestration Plane
+- **Purpose:** Centralized control of telemetry, VLAN reassignment, VM orchestration, and automated remediation.
+- **Capabilities:** Integrates AI/ML detection, policy enforcement, and dynamic workflow adjustment.
+- **Security:** Operates with privileged access, isolated from direct experimentation traffic.
 
 ---
 
-# Trust Zones
+##  Trust Zones
+
+Trust zones enforce **logical and physical segmentation**, mitigating risk and ensuring experiment integrity.
 
 | Zone | Color | Role |
 |------|-------|------|
@@ -180,39 +154,45 @@ The virtual layer abstracts physical resources into **dynamic, isolated environm
 | Honeypot | 🔴 Red | Adversary traps, behavioral monitoring, telemetry collection |
 | Guest | ⚫ Black | Temporary access, non-critical or visitor workloads |
 
-**Enforcement:** Firewalls, VLANs, and policy-driven routing maintain strict isolation. Access controls ensure lateral movement is restricted and auditable.
+**Enforcement:**  
+Firewalls, VLANs, and policy-driven routing maintain strict isolation between zones. Access controls and authentication mechanisms ensure that lateral movement between zones is restricted and auditable.
 
 ---
 
-# Traffic Flow & Monitoring
+##  Traffic Flow & Monitoring
 
 **Traffic Architecture:**  
-- **Compute → Storage:** High-speed iSCSI connections  
-- **VM → Core Switch:** VLAN-segmented traffic controlled by orchestration  
-- **Honeypot → SOC:** Adversary activity captured and analyzed  
-- **Firewall → SOC:** IDS/IPS logs and security alerts  
-- **OOB → Hardware:** Secure remote management  
-- **LLM → Hypervisors / SOC:** Orchestration commands and telemetry analysis
+- **Compute → Storage:** High-speed iSCSI connections for VM data storage and retrieval.  
+- **VM → Core Switch:** VLAN-segmented traffic controlled by orchestration and security policies.  
+- **Honeypot → SOC:** Adversary activity is captured and analyzed in real-time.  
+- **Firewall → SOC:** IDS/IPS logs and security alerts provide event visibility and historical audit trails.  
+- **OOB → Hardware:** Secure remote management ensures continuous availability of all physical resources.  
+- **LLM → Hypervisors / SOC:** Orchestration commands, automated response, and telemetry analysis.
 
-**Telemetry Integration:** Central correlation of logs, metrics, and network traffic provides **full-spectrum observability**.
-
----
-
-# Dynamic Orchestration
-
-**Capabilities:**  
-- VLAN Reassignment: Millisecond-scale network adjustments  
-- VM Migration: Live workload movement  
-- Policy-Driven Automation: LLM enforces security, reroutes traffic, activates honeypots/tar pits  
-- Experiment Feedback Loops: AI/ML evaluation informs orchestration decisions
-
-This framework ensures **experiments replicate real-world dynamism** while maintaining containment.
+**Telemetry Integration:**  
+All logs, metrics, and network traffic are correlated centrally in the SOC, providing **full-spectrum observability** for both operational monitoring and reproducible research.
 
 ---
 
-# Rendering & Visualization
+##  Dynamic Orchestration
 
-- **Static Diagrams:** `/assets/diagram.svg`  
-- **Interactive Visualizations:** [Mermaid Live Editor](https://mermaid.live/) or [MermaidCharts.com](https://mermaidcharts.com/)  
-- **Features:** Color-coded zones, workflow paths, orchestration layers, component interdependencies  
-- **Purpose:** Supports documentation and live analysis of architecture and operational flow
+EvoSec supports **real-time, AI-driven orchestration**:
+
+- **VLAN Reassignment:** Millisecond-scale network adjustments triggered by policy engines or AI/ML analysis.  
+- **VM Migration:** Live movement of workloads to balance performance, isolate threats, or optimize experiments.  
+- **Policy-Driven Automation:** LLM Agent enforces security policies, activates honeypots/tar pits, and reroutes traffic autonomously.  
+- **Experiment Feedback Loops:** Continuous evaluation by AI/ML models informs orchestration decisions, ensuring adaptive responses and high-fidelity testing conditions.
+
+This orchestration framework ensures that **experiments replicate real-world dynamism**, while maintaining containment and operational integrity.
+
+---
+
+##  Rendering & Visualization
+
+- **Static Diagrams:** `/assets/diagram.svg` provides a reference for system layout.  
+- **Interactive Visualizations:** Render diagrams dynamically via [Mermaid Live Editor](https://mermaid.live/) or [MermaidCharts.com](https://mermaidcharts.com/).  
+- **Diagram Features:** Color-coded zones, workflow paths, orchestration layers, and component interdependencies.  
+- **Purpose:** Enhances comprehension of architecture, operational flow, and experiment planning, supporting both documentation and live analysis.
+
+---
+
