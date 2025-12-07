@@ -1,10 +1,10 @@
-# EvoSec-Lab Monitoring & Telemetry
+# SOC_Replay Monitoring & Telemetry
 
 ---
 
 ## 👁️ Overview
 
-Monitoring and telemetry are **core to EvoSec-Lab's security and operational integrity**, providing real-time visibility across:
+Monitoring and telemetry are **core to SOC_Replay security and operational integrity**, providing real-time visibility across:
 
 - Virtual machines  
 - Network flows  
