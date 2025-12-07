@@ -1,10 +1,10 @@
-# EvoSec-Lab CI/CD & Automation
+# SOC_Replay CI/CD & Automation
 
 ---
 
 ## ⚙️ Overview
 
-EvoSec-Lab employs a **fully automated, infrastructure-as-code (IaC) driven environment** to streamline deployment, orchestration, and management. The automation layer is tightly integrated with the **LLM agent**, enabling dynamic, real-time responses across the lab.
+SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven environment** to streamline deployment, orchestration, and management. The automation layer is tightly integrated with the **LLM agent**, enabling dynamic, real-time responses across the lab.
 
 ---
 
