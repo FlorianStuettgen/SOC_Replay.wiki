@@ -1,10 +1,10 @@
-# EvoSec-Lab Hardware Inventory
+# SOC_Replay Hardware Inventory
 
 ---
 
 ## 🏢 Physical Rack Components
 
-EvoSec-Lab leverages enterprise-grade hardware for reliability, performance, and reproducibility.
+SOC_Replay leverages enterprise-grade hardware for reliability, performance, and reproducibility.
 
 | Device | Role | Key Specs | Notes |
 |--------|------|-----------|-------|
