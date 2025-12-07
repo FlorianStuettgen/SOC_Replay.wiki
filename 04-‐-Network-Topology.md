@@ -1,10 +1,10 @@
-# EvoSec-Lab Network Topology
+# SOC_Replay Network Topology
 
 ---
 
 ## 🌐 Overview
 
-EvoSec-Lab employs a **segmented, zero-trust inspired network architecture** designed for:
+SOC_Replay employs a **segmented, zero-trust inspired network architecture** designed for:
 
 - Security research and honeypot deployment  
 - Dynamic VLAN orchestration  
@@ -77,4 +77,4 @@ Use the included **Mermaid diagram** (`/assets/diagram.svg`) to see:
 - Trust zones and traffic flows  
 - LLM orchestration paths  
 
-This topology allows EvoSec-Lab to operate **like an enterprise lab**, enabling secure, repeatable experimentation while providing rich observability and automation.
+This topology allows SOC_Replay to operate **like an enterprise lab**, enabling secure, repeatable experimentation while providing rich observability and automation.
