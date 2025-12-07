@@ -1,10 +1,10 @@
-# EvoSec-Lab Roadmap
+# SOC_Replay Roadmap
 
 ---
 
 ## 🌟 Overview
 
-The EvoSec-Lab roadmap outlines **planned upgrades, expansions, and enhancements** to maintain the lab at a **portfolio-grade, research-ready level**. Focus areas include **automation, security, observability, and infrastructure scalability**.
+The SOC_Replay roadmap outlines **planned upgrades, expansions, and enhancements** to maintain the lab at a **portfolio-grade, research-ready level**. Focus areas include **automation, security, observability, and infrastructure scalability**.
 
 ---
 
