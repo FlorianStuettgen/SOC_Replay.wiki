@@ -2,13 +2,13 @@
 
 ---
 
-## ⚙️ Overview
+## Overview
 
 SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven environment** to streamline deployment, orchestration, and management. The automation layer is tightly integrated with the **LLM agent**, enabling dynamic, real-time responses across the lab.
 
 ---
 
-## 🧩 Automation Architecture
+## Automation Architecture
 
 | Component | Role | Notes |
 |-----------|------|------|
@@ -21,7 +21,7 @@ SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven envi
 
 ---
 
-## 🚀 Deployment Workflow
+## Deployment Workflow
 
 1. **Code & IaC Changes**  
    - Changes pushed to Git repository trigger CI/CD pipelines.
@@ -37,7 +37,7 @@ SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven envi
 
 ---
 
-## 🔄 Continuous Integration / Continuous Deployment
+## Continuous Integration / Continuous Deployment
 
 - **CI Pipeline**:
   - Lints IaC templates  
@@ -50,7 +50,7 @@ SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven envi
 
 ---
 
-## 🧠 LLM-Driven Automation
+## LLM-Driven Automation
 
 - **Dynamic VLAN Reassignment**: Moves VMs between zones at millisecond scale.  
 - **Honeypot & Tar Pit Control**: Automatic activation based on detected threats.  
@@ -59,7 +59,7 @@ SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven envi
 
 ---
 
-## 📋 Benefits
+## Benefits
 
 - **Speed & Repeatability**: Infrastructure and VMs deployed consistently in minutes.  
 - **Security & Containment**: Automated responses reduce human error and reaction time.  
@@ -68,7 +68,7 @@ SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven envi
 
 ---
 
-## 💡 Notes
+## Notes
 
 - Pipelines are **modular** to support experimentation and future expansion.  
 - IaC scripts are version-controlled and documented for reproducibility.  
