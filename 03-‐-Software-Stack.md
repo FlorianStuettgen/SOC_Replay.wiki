@@ -2,7 +2,7 @@
 
 ---
 
-## 🖥️ Hypervisors & Virtualization
+## Hypervisors & Virtualization
 
 | Layer | Technology | Role | Notes |
 |-------|-----------|------|-------|
@@ -13,7 +13,7 @@
 
 ---
 
-## 🛠️ Operating Systems
+## Operating Systems
 
 | System | Role | Notes |
 |--------|------|------|
@@ -23,7 +23,7 @@
 
 ---
 
-## 🌐 Networking & Security Software
+## Networking & Security Software
 
 | Tool | Purpose | Notes |
 |------|--------|------|
@@ -34,7 +34,7 @@
 
 ---
 
-## 🤖 Automation & Orchestration
+## Automation & Orchestration
 
 | Component | Role | Notes |
 |-----------|------|------|
@@ -45,7 +45,7 @@
 
 ---
 
-## 📊 Monitoring & Logging
+## Monitoring & Logging
 
 | Tool | Purpose | Notes |
 |------|--------|------|
@@ -55,7 +55,7 @@
 
 ---
 
-## 💾 Storage & Backup Software
+## Storage & Backup Software
 
 | Software | Role | Notes |
 |----------|------|------|
@@ -65,7 +65,7 @@
 
 ---
 
-## ✅ Summary
+## Summary
 
 The software stack in SOC_Replay emphasizes:
 
