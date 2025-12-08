@@ -181,7 +181,7 @@ All logs, metrics, and network traffic are correlated centrally in the SOC, prov
 
 SOC_Replay supports **real-time, AI-driven orchestration**:
 
-- **VLAN Reassignment:** Millisecond-scale network adjustments triggered by policy engines or AI/ML analysis.  
+- **VLAN Reassignment:** Network adjustments triggered by policy engines or AI/ML analysis.  
 - **VM Migration:** Live movement of workloads to balance performance, isolate threats, or optimize experiments.  
 - **Policy-Driven Automation:** LLM Agent enforces security policies, activates honeypots/tar pits, and reroutes traffic autonomously.  
 - **Experiment Feedback Loops:** Continuous evaluation by AI/ML models informs orchestration decisions, ensuring adaptive responses and high-fidelity testing conditions.
