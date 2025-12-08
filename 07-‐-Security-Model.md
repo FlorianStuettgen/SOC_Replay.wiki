@@ -2,7 +2,7 @@
 
 ---
 
-## 🛡️ Overview
+## Overview
 
 SOC_Replay implements a **multi-layered security model** designed for:
 
@@ -15,7 +15,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ---
 
-## 🔒 Trust Zones & Network Segmentation
+## Trust Zones & Network Segmentation
 
 | Zone | Color | Purpose | Security Controls |
 |------|-------|--------|-----------------|
@@ -28,7 +28,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ---
 
-## 🖥️ VM & Host Hardening
+## VM & Host Hardening
 
 - **Qubes OS Templates**: Strict compartmentalization of VMs  
 - **Proxmox VE**: Secure hypervisor management and encrypted storage  
@@ -38,7 +38,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ---
 
-## 🔐 Network Security
+## Network Security
 
 - **VLAN Segmentation**: Enforces isolation between Lab, Core, DMZ, and Honeypot zones  
 - **Firewalls & ACLs**: Cisco ASA and SonicWall control ingress and egress traffic  
@@ -47,7 +47,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ---
 
-## 👁️ SOC & Threat Monitoring
+## SOC & Threat Monitoring
 
 - Real-time logging of all traffic and system events  
 - Honeypots and tar pits capture attacker behavior for research  
@@ -59,7 +59,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ---
 
-## 🤖 LLM-Driven Security Automation
+## LLM-Driven Security Automation
 
 - Orchestrates **millisecond-scale VLAN shifts** to contain or isolate threats  
 - Automatically arms or disarms honeypots based on detected activity  
@@ -68,7 +68,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ---
 
-## 🔄 Policy & Compliance
+## Policy & Compliance
 
 - **Access Control Policies**: Role-based access, MFA for critical systems  
 - **Audit Logging**: Complete traceability of changes, triggers, and responses  
@@ -77,7 +77,7 @@ Security is integrated across **network zones, virtual machines, storage, and au
 
 ---
 
-## ✅ Summary
+## Summary
 
 SOC_Replay security model achieves:
 
