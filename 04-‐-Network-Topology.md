@@ -2,7 +2,7 @@
 
 ---
 
-## 🌐 Overview
+## Overview
 
 SOC_Replay employs a **segmented, zero-trust inspired network architecture** designed for:
 
@@ -15,7 +15,7 @@ The topology integrates **physical switches, firewalls, hypervisors, and virtual
 
 ---
 
-## 🗂️ VLANs & Zones
+## VLANs & Zones
 
 | VLAN / Zone | Color | Purpose | Components |
 |------------|-------|--------|------------|
@@ -29,7 +29,7 @@ The topology integrates **physical switches, firewalls, hypervisors, and virtual
 
 ---
 
-## 🔀 Core Networking Components
+## Core Networking Components
 
 | Device | Role | Notes |
 |--------|------|------|
@@ -39,7 +39,7 @@ The topology integrates **physical switches, firewalls, hypervisors, and virtual
 
 ---
 
-## 🖧 Traffic Flow Highlights
+## Traffic Flow Highlights
 
 - **App VMs → Core Switch**: VLAN traffic flows to switch, segregated by Lab VLAN  
 - **Honeypots / Tar Pits → SOC**: All traffic mirrored to SOC for inspection  
@@ -50,7 +50,7 @@ The topology integrates **physical switches, firewalls, hypervisors, and virtual
 
 ---
 
-## 🧠 LLM-Driven Dynamic Orchestration
+## LLM-Driven Dynamic Orchestration
 
 - Real-time VLAN shifting at millisecond scale for threat containment  
 - Activation / deactivation of honeypots and tar pits based on detected events  
@@ -59,7 +59,7 @@ The topology integrates **physical switches, firewalls, hypervisors, and virtual
 
 ---
 
-## 🔒 Zero-Trust Principles
+## Zero-Trust Principles
 
 - Network segmentation with strict ACLs per zone  
 - Monitoring and logging at every ingress/egress point  
@@ -68,7 +68,7 @@ The topology integrates **physical switches, firewalls, hypervisors, and virtual
 
 ---
 
-## 📌 Visualization
+## Visualization
 
 Use the included **Mermaid diagram** (`/assets/diagram.svg`) to see:
 
