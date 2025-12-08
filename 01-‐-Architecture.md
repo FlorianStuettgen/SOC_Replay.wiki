@@ -46,7 +46,9 @@ Working in concert, these elements create an environment that supports rigorous 
 
 A core feature of SOC_Replay is its **modular trust zone system**, which underpins both security and operational effectiveness. The environment is segmented into distinct zones—administrative, laboratory, core, and honeypot—ensuring logical and physical separation. Each zone is governed by clear boundaries, enforced through policy controls and network segmentation, thereby limiting the risk of lateral movement in the event of a compromise and protecting critical assets and sensitive data.
 
-Administrative workstations are isolated from laboratory virtual machines, while decoy honeypots are positioned in separate network segments to attract and analyse adversarial activity without jeopardizing core systems. This layered approach strengthens the overall security posture and allows for granular control over access, permissions, and monitoring within each zone.
+Administrative workstations are isolated from laboratory virtual machines, while decoy honeypots are positioned in separate network segments to attract and analyse adversarial activity without jeopardizing core systems. This layered approach strengthens the overall security posture and allows for granular control over access, permissions, and monitoring within each zone:
+
+![alt](https://github.com/FlorianStuettgen/SOC_Replay/blob/8ad5eefb2e37ff6bad7cd70d0e5ad9aab76fd0aa/assets/diagrams/diagram.svg)
 
 Physical separation is maintained using dedicated hardware, secure VLANs, and controlled access points. Logical separation leverages software-defined networking and strict firewall rules. Combined, these measures form a robust containment strategy that ensures even sophisticated attacks cannot traverse the environment unchecked.
 
