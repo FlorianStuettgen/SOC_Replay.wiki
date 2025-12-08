@@ -2,13 +2,13 @@
 
 ---
 
-## 🌟 Overview
+## Overview
 
 The SOC_Replay roadmap outlines **planned upgrades, expansions, and enhancements** to maintain the lab at a **portfolio-grade, research-ready level**. Focus areas include **automation, security, observability, and infrastructure scalability**.
 
 ---
 
-## 🏗️ Short-Term Goals (0–6 months)
+## Short-Term Goals (0–6 months)
 
 | Goal | Description | Status |
 |------|------------|--------|
@@ -20,7 +20,7 @@ The SOC_Replay roadmap outlines **planned upgrades, expansions, and enhancements
 
 ---
 
-## 🚀 Mid-Term Goals (6–18 months)
+## Mid-Term Goals (6–18 months)
 
 | Goal | Description | Status |
 |------|------------|--------|
@@ -32,7 +32,7 @@ The SOC_Replay roadmap outlines **planned upgrades, expansions, and enhancements
 
 ---
 
-## 🌌 Long-Term Goals (18+ months)
+## Long-Term Goals (18+ months)
 
 | Goal | Description | Status |
 |------|------------|--------|
@@ -44,7 +44,7 @@ The SOC_Replay roadmap outlines **planned upgrades, expansions, and enhancements
 
 ---
 
-## 🧩 Strategic Focus
+## Strategic Focus
 
 1. **Security First** – Maintain and enhance zero-trust architecture, honeypots, and LLM-driven orchestration.  
 2. **Automation & Observability** – Expand CI/CD pipelines, IaC practices, and telemetry systems.  
@@ -54,7 +54,7 @@ The SOC_Replay roadmap outlines **planned upgrades, expansions, and enhancements
 
 ---
 
-## 📌 Notes
+## Notes
 
 - The roadmap is **living and adaptive**, with LLM automation continuously providing feedback and guiding infrastructure improvements.  
 - Achievements will be documented in the wiki with images, diagrams, and performance metrics for reproducibility.  
