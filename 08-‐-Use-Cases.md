@@ -2,13 +2,13 @@
 
 ---
 
-## 🌟 Overview
+## Overview
 
 SOC_Replay is designed to **simulate enterprise-grade environments** while providing flexibility for experimentation. Its use cases span **security research, network testing, virtualization, automation, and educational demonstration**.
 
 ---
 
-## 🖥️ Virtualization & Lab Testing
+## Virtualization & Lab Testing
 
 - **Multi-VM Experiments**: Run diverse workloads across multiple virtual machines without affecting production systems  
 - **Proxmox & Qubes OS Labs**: Test hypervisor configurations, snapshot recovery, and failover scenarios  
@@ -18,7 +18,7 @@ SOC_Replay is designed to **simulate enterprise-grade environments** while provi
 
 ---
 
-## 🛡️ Security Research & Honeypots
+## Security Research & Honeypots
 
 - **Honeypot Engagement**: Deploy low-interaction honeypots to capture attacker behavior  
 - **Tar Pit Deployment**: Slow down malicious actors for in-depth study  
@@ -28,7 +28,7 @@ SOC_Replay is designed to **simulate enterprise-grade environments** while provi
 
 ---
 
-## 🔀 Network Orchestration & Dynamic VLANs
+## Network Orchestration & Dynamic VLANs
 
 - **Real-Time VLAN Shifts**: Move VMs between zones in milliseconds to contain threats or optimize resources  
 - **LLM-Driven Automation**: Automatically responds to anomalies by reassigning VMs or activating security services  
@@ -37,7 +37,7 @@ SOC_Replay is designed to **simulate enterprise-grade environments** while provi
 
 ---
 
-## 🤖 Automation & CI/CD
+## Automation & CI/CD
 
 - **Infrastructure as Code**: Provision lab environments using Ansible and Terraform  
 - **Continuous Deployment**: Automate updates, patching, and configuration changes  
@@ -47,7 +47,7 @@ SOC_Replay is designed to **simulate enterprise-grade environments** while provi
 
 ---
 
-## 📊 Monitoring & Telemetry Use
+## Monitoring & Telemetry Use
 
 - **Real-Time Observability**: Track CPU, memory, network, and storage across all zones  
 - **Alerting & Dashboards**: Metrics and logs displayed in Grafana and ELK for proactive responses  
@@ -57,7 +57,7 @@ SOC_Replay is designed to **simulate enterprise-grade environments** while provi
 
 ---
 
-## 🏗️ Research & Educational Demonstration
+## Research & Educational Demonstration
 
 - **Portfolio Showcase**: Demonstrate enterprise-grade architecture and automation practices  
 - **Teaching Tool**: Use SOC_Replay to educate peers or students about network segmentation, security automation, and CI/CD workflows  
@@ -67,7 +67,7 @@ SOC_Replay is designed to **simulate enterprise-grade environments** while provi
 
 ---
 
-## ✅ Summary
+## Summary
 
 SOC_Replay provides a **versatile, secure, and highly automated environment** for:
 
