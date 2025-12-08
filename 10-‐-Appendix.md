@@ -1,10 +1,10 @@
-# EvoSec-Lab Appendix
+# SOC_Replay Appendix
 
 ---
 
 ## 📚 Overview
 
-The Appendix provides **supporting documentation, references, and supplementary information** for EvoSec-Lab. It includes hardware details, software versions, configuration notes, and external references to aid reproducibility and portfolio presentation.
+The Appendix provides **supporting documentation, references, and supplementary information** for SOC_Replay. It includes hardware details, software versions, configuration notes, and external references to aid reproducibility and portfolio presentation.
 
 ---
 
@@ -30,7 +30,6 @@ The Appendix provides **supporting documentation, references, and supplementary 
 | Proxmox VE | 8.x | Virtualization and storage orchestration |
 | SELKS | 8.x | Security monitoring console |
 | Suricata IDS/IPS | 7.x | Real-time threat detection |
-| Ansible | 8.x | Configuration management & automation |
 | Terraform | 1.x | Infrastructure provisioning |
 | Docker / Podman | Latest | Container experimentation |
 | Prometheus | 2.x | Metrics collection |
@@ -64,14 +63,14 @@ The Appendix provides **supporting documentation, references, and supplementary 
 2. [Proxmox VE Administration Guide](https://pve.proxmox.com/pve-docs/)  
 3. [SELKS Project](https://www.stamus-networks.com/open-source/selks/)  
 4. [Suricata IDS/IPS](https://suricata.io/)  
-5. [Ansible Documentation](https://docs.ansible.com/)  
-6. [Terraform Documentation](https://www.terraform.io/docs/)  
-7. [Mermaid Live Editor](https://mermaid.live/)  
+5. [Terraform Documentation](https://www.terraform.io/docs/)
+6. [Mermaid Live Editor](https://mermaid.live/)  
+   
 
 ---
 
 ## ✅ Notes
 
-- This appendix is intended as a **comprehensive reference** for anyone replicating or reviewing EvoSec-Lab.  
+- This appendix is intended as a **comprehensive reference** for anyone replicating or reviewing SOC_Replay.  
 - All assets, scripts, and documentation are version-controlled and organized for **easy portfolio presentation**.  
 - Updates to hardware, software, or
