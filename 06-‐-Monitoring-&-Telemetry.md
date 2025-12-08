@@ -2,7 +2,7 @@
 
 ---
 
-## 👁️ Overview
+## Overview
 
 Monitoring and telemetry are **core to SOC_Replay security and operational integrity**, providing real-time visibility across:
 
@@ -15,7 +15,7 @@ This allows **proactive detection**, **dynamic orchestration**, and **historical
 
 ---
 
-## 🛠️ Key Monitoring Components
+## Key Monitoring Components
 
 | Component | Role | Notes |
 |-----------|------|------|
@@ -28,7 +28,7 @@ This allows **proactive detection**, **dynamic orchestration**, and **historical
 
 ---
 
-## 📊 Metrics Tracked
+## Metrics Tracked
 
 - **Compute Metrics**: CPU, memory, storage I/O, VM uptime  
 - **Network Metrics**: Bandwidth, packet loss, VLAN traffic, firewall logs  
@@ -37,7 +37,7 @@ This allows **proactive detection**, **dynamic orchestration**, and **historical
 
 ---
 
-## 🔄 Data Flow & Telemetry Pipeline
+## Data Flow & Telemetry Pipeline
 
 1. **Data Collection**  
    - Logs and metrics collected from hypervisors, VMs, storage arrays, switches, and firewalls  
@@ -53,7 +53,7 @@ This allows **proactive detection**, **dynamic orchestration**, and **historical
 
 ---
 
-## 🔒 Security & SOC Integration
+## Security & SOC Integration
 
 - **IDS / IPS Feeds**: All suspicious activity is captured by Suricata and forwarded to SOC  
 - **Honeypot / Tar Pit Traffic**: Provides insight into attacker behavior without risking production workloads  
@@ -62,7 +62,7 @@ This allows **proactive detection**, **dynamic orchestration**, and **historical
 
 ---
 
-## ✅ Benefits
+## Benefits
 
 - **Proactive Threat Detection**: Early identification of attacks or anomalies  
 - **Visibility & Accountability**: Full traceability across all trust zones  
@@ -71,7 +71,7 @@ This allows **proactive detection**, **dynamic orchestration**, and **historical
 
 ---
 
-## 📌 Notes
+## Notes
 
 - Dashboards, alerts, and logs are version-controlled and can be exported for presentations or documentation.  
 - Telemetry architecture is modular and scalable, supporting additional VMs, VLANs, or storage expansions.
