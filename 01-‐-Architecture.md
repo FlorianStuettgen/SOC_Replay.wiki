@@ -195,7 +195,5 @@ This orchestration framework ensures that **experiments replicate real-world dyn
 - **Static Diagrams:** `/assets/diagram.svg` provides a reference for system layout.  
 - **Interactive Visualizations:** Render diagrams dynamically via [Mermaid Live Editor](https://mermaid.live/) or [MermaidCharts.com](https://mermaidcharts.com/).  
 - **Diagram Features:** Color-coded zones, workflow paths, orchestration layers, and component interdependencies.  
-- **Purpose:** Enhances comprehension of architecture, operational flow, and experiment planning, supporting both documentation and live analysis.
-
 ---
 
