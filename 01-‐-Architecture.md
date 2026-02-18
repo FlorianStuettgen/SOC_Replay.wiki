@@ -86,7 +86,7 @@ Strict segmentation and isolation are enforced through dedicated trust zones, ne
 
 
 **Adaptive Workflows:**  
-SOC_Replay adaptive workflows are powered by advanced orchestration systems, including large language models and machine learning analytics. These technologies facilitate dynamic adjustment of virtual machine placement, network routing, and experimental parameters. As new threats emerge or research objectives shift, the lab can automatically reconfigure itself to maintain relevance and realism.
+SOC_Replay adaptive workflows are powered by advanced orchestration systems, including models and machine learning analytics for interpretation. These technologies facilitate dynamic adjustment of virtual machine placement, network routing, and experimental parameters. As new threats emerge or research objectives shift, the lab can automatically reconfigure itself to maintain relevance and realism.
 
 **Full Observability:**  
 The architecture integrates comprehensive logging, telemetry pipelines, and performance metrics at every layer. All activity, whether benign or malicious, is captured and indexed for analysis. This full-spectrum observability ensures that experiments can be reproduced precisely and that actionable intelligence is generated to inform future research and operational decisions. Collected data is stored securely and made accessible to authorized users for real-time monitoring, historical analysis, and compliance reporting.
