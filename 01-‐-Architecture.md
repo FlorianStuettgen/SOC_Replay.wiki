@@ -64,7 +64,7 @@ Additionally, the orchestration framework supports scheduled tasks, on-demand sc
 
 #### Layered Monitoring
 
-Comprehensive and continuous monitoring is a cornerstone of SOC_Replay architecture. Telemetry is collected across all layers—hardware, operating systems, network devices, and application endpoints then fed into an integrated Security Operations Centre (SOC). 
+Comprehensive and continuous monitoring is a cornerstone of SOC_Replay architecture. Telemetry is collected across all layers (hardware, operating systems, network devices, and application endpoints) then fed into an integrated Security Operations Centre (SOC). 
 
 Advanced analytics tools process this data to deliver high-resolution insights into system behaviour, user activity, and network traffic.
 
