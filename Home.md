@@ -1,139 +1,78 @@
-<img width="1024" height="373" alt="logo" src="https://github.com/user-attachments/assets/e039cf91-6e0c-4182-807c-1a5c6d35e06b" />
+# SOC_Replay Wiki
 
----
+<img width="1024" height="373" alt="SOC_Replay logo" src="https://github.com/user-attachments/assets/e039cf91-6e0c-4182-807c-1a5c6d35e06b" />
 
-##  Welcome to SOC_Replay
+SOC_Replay is a segmented cybersecurity research lab for controlled threat simulation, honeypot observation, telemetry collection, and automation experiments. The lab combines enterprise-style hardware, virtualized workloads, firewall-enforced trust zones, IDS/IPS monitoring, and policy-driven orchestration patterns.
 
-</div>
+This wiki is the operating map for the project: it explains what exists, how the pieces fit together, how experiments should be run, and where the supporting repository documentation lives.
 
-SOC_Replay is a cybersecurity research lab built for experimentation and operational analysis. This exciting new platform brings together honeypots, intrusion detection, automation, and monitoring into a unified environment, enabling practical testing and innovation. 
+## Start Here
 
-Visit the wiki for a detailed breakdown of SOC_Replay’s architecture, components, and experiments:
-[SOC_Replay Wiki](https://github.com/FlorianStuettgen/SOC_Replay/wiki).
+| Path | Best first stop |
+| --- | --- |
+| New reader | [Architecture](01-Architecture) |
+| Lab operator | [Operations Runbook](11-Operations-Runbook) |
+| Security reviewer | [Security Model](07-Security-Model) |
+| Network reviewer | [Network Topology](04-Network-Topology) |
+| Firewall policy work | [Firewall Policy Reference](12-Firewall-Policy-Reference) |
+| Experiment planning | [Experiment Lifecycle](13-Experiment-Lifecycle) |
 
----
+## Documentation Map
 
-<div align="center">
+| Page | What it answers |
+| --- | --- |
+| [01 - Architecture](01-Architecture) | What problem SOC_Replay solves and how the lab is structured |
+| [02 - Hardware](02-Hardware) | Which physical and virtual components make up the lab |
+| [03 - Software Stack](03-Software-Stack) | Which platforms, services, and tools support the lab |
+| [04 - Network Topology](04-Network-Topology) | How VLANs, trust zones, firewalls, and monitoring paths fit together |
+| [05 - CI/CD and Automation](05-CI-CD-Automation) | What is automated now and what the target automation model should become |
+| [06 - Monitoring and Telemetry](06-Monitoring-Telemetry) | Which logs, metrics, and alerts support research and response |
+| [07 - Security Model](07-Security-Model) | How isolation, access control, and response guardrails are enforced |
+| [08 - Use Cases](08-Use-Cases) | Practical ways to use the lab for research, learning, and demos |
+| [09 - Roadmap](09-Roadmap) | Prioritized improvements and future build-out ideas |
+| [10 - Appendix](10-Appendix) | References, repository paths, glossary, and maintenance notes |
+| [11 - Operations Runbook](11-Operations-Runbook) | Repeatable operator workflows for starting, changing, and restoring the lab |
+| [12 - Firewall Policy Reference](12-Firewall-Policy-Reference) | How to use the ASA, SonicWall, NAT, ACL, VPN, IDS, and hardening docs |
+| [13 - Experiment Lifecycle](13-Experiment-Lifecycle) | A repeatable pattern for planning, running, capturing, and publishing experiments |
 
-##  Key Features: 
+## Repository Assessment
 
-| Feature | Description |
-|:------:|:-----------|
-| **Enterprise-Grade** | High-performance servers, storage, and networking for advanced research. |
-| **Zones** | VLANs create isolated spaces for honeypots, tar pits, DMZs, and management networks. |
-| **AI-Driven** | Models orchestrate network, security for rapid responses. |
-| **Automated** | Streamlining of VM provisioning,  deployment, and configuration management at scale. |
-| **Full Observability** | Monitoring and dashboards for intrusion detection and logs provide actionable insights. |
-| **Zero-Trust Security** | Compartmentalized VMs, automated threat response, and SOC integration enforce strict operational security. |
+The repository already has a useful documentation base:
 
-</div>
+- A clear top-level README and numbered architecture pages.
+- Hardware, software, network, security, monitoring, use-case, roadmap, and appendix coverage.
+- Visual assets in `assets/diagrams` and `assets/photos`.
+- Detailed firewall policy examples in `docs/infra/lab-firewall-policies`.
+- Placeholder guidance for future scripts and playbooks in `docs/infra`.
 
----
+The wiki needed a cleanup pass:
 
-## Quick Navigation
+- Several pages had encoding artifacts such as `â€™`, `ðŸ`, and broken symbols.
+- Page names used nonstandard dash characters that made URLs harder to read.
+- The wiki did not expose the deeper firewall policy documentation.
+- The existing pages described the lab well, but they did not give operators a repeatable runbook.
+- CI/CD and automation language needed clearer separation between current documentation and target implementation.
 
-<div align="left">
+This version cleans the page text, normalizes navigation, adds a sidebar, and introduces operational reference pages.
 
-<details open>
-  <summary><strong>SOC_Replay Wiki Table of Contents</strong></summary>
+## Current Lab Themes
 
-- [01 – Architecture](https://github.com/FlorianStuettgen/SOC_Replay/wiki/01-%E2%80%90-Architecture)
-- [02 – Hardware](https://github.com/FlorianStuettgen/SOC_Replay/wiki/02-%E2%80%90-Hardware)
-- [03 – Software Stack](https://github.com/FlorianStuettgen/SOC_Replay/wiki/03-%E2%80%90-Software-Stack)
-- [04 – Network Topology](https://github.com/FlorianStuettgen/SOC_Replay/wiki/04-%E2%80%90-Network-Topology)
-- [05 – CI/CD & Automation](https://github.com/FlorianStuettgen/SOC_Replay/wiki/05-%E2%80%90-CI-CD-&-Automation)
-- [06 – Monitoring & Telemetry](https://github.com/FlorianStuettgen/SOC_Replay/wiki/06-%E2%80%90-Monitoring-&-Telemetry)
-- [07 – Security Model](https://github.com/FlorianStuettgen/SOC_Replay/wiki/07-%E2%80%90-Security-Model)
-- [08 – Use Cases](https://github.com/FlorianStuettgen/SOC_Replay/wiki/08-%E2%80%90-Use-Cases)
-- [09 – Roadmap](https://github.com/FlorianStuettgen/SOC_Replay/wiki/09-%E2%80%90-Roadmap)
-- [10 – Appendix](https://github.com/FlorianStuettgen/SOC_Replay/wiki/10-%E2%80%90-Appendix)
-
-</details>
-</div>
-
----
-
-## SOC_Replay Capabilities
-
-SOC_Replay provides a comprehensive environment for cybersecurity research experimentation and demonstration, from multi-VM experiments and containerized services to hypervisor snapshots for flexible and reproducible lab testing: 
-
-```mermaid
-graph LR
-    A["SOC_Replay Environment"] --> B["Multi-VM Experiments"]
-    A --> C["Containerized Services"]
-    A --> D["Hypervisor Snapshots"]
-
-    B --> E["Flexible Testing"]
-    C --> E
-    D --> E
-
-    E --> F["Reproducible Results"]
-```
-The platform integrates honeypots, tar pits, and IDS/IPS systems to enable controlled analysis of attacker behavior and threat research, while dynamic network orchestration allows fast VLAN reconfigurations and automated containment, simulating complex operational scenarios. 
-
-AI-driven automation, Infrastructure-as-Code provisioning, and pipelines ensure seamless, scalable operations, while real-time dashboards, logging, and alerts provide complete observability and actionable insights. Designed with reproducibility and demonstration in mind, SOC_Replay-Lab serves as a professional and educational showcase of enterprise lab practices and research-grade workflows.
-
----
-
-## Security First
 ```mermaid
 graph TD
-    Core[Zero-Trust Core] --> VLAN[Segmented VLANs]
-    Core --> AI[AI Threat Detection]
-    Core --> SOC[SOC Monitoring]
-    Core --> Isolation[Traffic Isolation]
+    A["SOC_Replay"] --> B["Segmented Trust Zones"]
+    A --> C["Controlled Experiments"]
+    A --> D["Telemetry and SOC Monitoring"]
+    A --> E["Automation Patterns"]
 
-    VLAN --> Outcome[Secure & Resilient Lab]
-    AI --> Outcome
-    SOC --> Outcome
-    Isolation --> Outcome
+    B --> F["Containment"]
+    C --> G["Repeatability"]
+    D --> H["Evidence"]
+    E --> I["Fast Recovery"]
 ```
-SOC_Replay is built around a multi-layered zero-trust security model, combining segmented VLANs, AI-driven threat detection, and SOC-integrated monitoring. Suspicious activity is automatically contained, and dynamic traffic isolation ensures the environment remains secure and resilient. This approach enables advanced experimentation without compromising operational safety.
 
----
+## Maintenance Notes
 
-## AI-Driven Automation, Observability & Telemetry
-
-SOC_Replay is a smart lab orchestration platform that leverages AI, machine learning, and DevOps to automate, optimize, and secure research environments. It continuously monitors system status and network traffic, providing real-time optimization, intelligent threat detection, and automated responses.
-Core capabilities include dynamic network configuration, adaptive honeypot-based deception, and event-driven anomaly detection, enabling researchers to study threats while maintaining integrity. 
-
-QubesOS is utilized for secure, compartmentalized experimentation, and SaltStack for advanced configuration management and automated provisioning.
-Supporting automated deployment, updates, scaling, adaptive experiments, and predictive maintenance, the system enhances control and efficiency while AI automation ensures secure, responsive, and adaptable lab infrastructure.
-
-The system delivers granular observability across infrastructure, apps, and network by collecting metrics such as CPU, memory, storage I/O, and network-traffic deep packet inspection for detailed analysis and interpretation: 
-
-<div align="center">
-
-<img width="725" height="543" alt="NSTscreen013" src="https://github.com/user-attachments/assets/cf118ed6-64b2-4ed3-bbdd-02fedad4afd5" />
-
-</div>
-
-The ELK stack provides central logging for real-time event tracking and anomaly detection, while Grafana dashboards visualize system and security status.
-SOC integration enables continuous monitoring, advanced threat detection, and prompt response to abnormal activities. 
-
-By bringing together data from multiple sources, SOC_Replay turns raw information into actionable insights, improving operational efficiency and maintaining strong security:
-
-![Untitled](https://github.com/user-attachments/assets/11ca33e1-3acc-4314-af37-2aa7e385bd2c)
-
-
----
-
-<div align="center">
-
-## Why SOC_Replay?
-
-SOC_Replay combines enterprise-grade infrastructure, AI-automation & security for professional research and education.
-
-As of December 2025, SOC_Replay is now fully operational!
-
-
-![test2](https://github.com/user-attachments/assets/7388aa89-6603-4772-b960-438a4a78339b)
-
-Visit us for more details on SOC_Replay’s architecture, components, and ongoing experiments:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Florian_Stuettgen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/florian-stuettgen/)
-[![SOC_Replay Wiki](https://img.shields.io/badge/SOC_Replay-Wiki-0A66C2?style=for-the-badge&logo=github)](https://github.com/FlorianStuettgen/SOC_Replay/wiki)
-
-</div>
-
-
+- Keep wiki pages concise and operator-focused.
+- Keep deep configuration examples in the main repository under `docs/infra`.
+- Update this wiki when hardware, VLANs, lab services, or experiment workflows change.
+- Do not publish real secrets, public IP addresses, private keys, production credentials, or live management endpoints.
