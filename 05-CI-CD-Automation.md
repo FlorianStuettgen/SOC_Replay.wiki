@@ -1,75 +1,92 @@
-# SOC_Replay CI/CD & Automation
+# 05 - CI/CD and Automation
 
----
+Automation in SOC_Replay should make the lab easier to reproduce, safer to change, and faster to recover. This page defines the target workflow and the guardrails for moving from documented manual procedures to tested automation.
 
-## Overview
+## Automation Scope
 
-SOC_Replay employs a **fully automated, infrastructure-as-code (IaC) driven environment** to streamline deployment, orchestration, and management. The automation layer is tightly integrated with the **LLM agent**, enabling dynamic, real-time responses across the lab.
+| Area | Automation candidates | Risk level |
+| --- | --- | --- |
+| Documentation | Link checks, Markdown linting, page generation | Low |
+| VM lifecycle | Template creation, provisioning, snapshots, teardown | Medium |
+| Monitoring | Dashboard exports, alert rules, log collection | Medium |
+| Firewall policy | ACL validation, NAT review, config backup | High |
+| Network topology | VLAN creation, trunk changes, route changes | High |
+| Response actions | VM isolation, honeypot activation, tar pit routing | Highest |
 
----
+High-risk automation should require review, test evidence, and a rollback path.
 
-## Automation Architecture
+## Recommended Pipeline Model
 
-| Component | Role | Notes |
-|-----------|------|------|
-| **LLM Agent** | Real-time orchestration | Reads logs, triggers VLAN shifts, activates/deactivates honeypots and tar pits |
-| **Ansible** | Configuration management | Automates VM setup, software installation, and network configuration |
-| **Terraform** | Infrastructure provisioning | Declarative management of virtualized resources and networking |
-| **GitHub Actions / CI Pipelines** | Continuous deployment | Automates lab updates, VM provisioning, and service orchestration |
-| **Cron / Scheduler VMs** | Routine tasks | Handles backups, snapshot rotations, and scheduled tests |
-| **Prometheus + Grafana** | Observability & alerting | Metrics-driven triggers feed into the LLM orchestration plane |
+```mermaid
+graph TD
+    A["Proposed change"] --> B["Static validation"]
+    B --> C["Lab dry run"]
+    C --> D["Snapshot / backup"]
+    D --> E["Apply to scoped target"]
+    E --> F["Verify telemetry"]
+    F --> G["Document result"]
+```
 
----
+## CI Checks to Add First
 
-## Deployment Workflow
+Start with checks that cannot harm the lab:
 
-1. **Code & IaC Changes**  
-   - Changes pushed to Git repository trigger CI/CD pipelines.
-2. **Build & Validation**  
-   - VMs and containers are provisioned using Ansible and Terraform.  
-   - Linting, validation, and configuration checks executed automatically.
-3. **Dynamic Orchestration**  
-   - LLM agent monitors logs and metrics.  
-   - VLAN shifts or honeypot activations triggered if anomalies detected.
-4. **Monitoring & Feedback**  
-   - Prometheus/Grafana dashboards display real-time health metrics.  
-   - Alerts and logs are fed into SOC for analysis.
+- Markdown linting for wiki and `docs/`.
+- Link validation for internal wiki links and repository paths.
+- Secret scanning for committed credentials, tokens, SNMP communities, and VPN keys.
+- Syntax checks for Ansible, Terraform, shell, and firewall snippets where practical.
+- Diagram rendering checks for Mermaid and SVG assets.
 
----
+These checks give quick feedback without touching infrastructure.
 
-## Continuous Integration / Continuous Deployment
+## Promotion Path
 
-- **CI Pipeline**:
-  - Lints IaC templates  
-  - Validates VM/container configurations  
-  - Runs automated test scenarios  
-- **CD Pipeline**:
-  - Applies configuration changes to Qubes OS & Proxmox VMs  
-  - Deploys or updates lab applications  
-  - Orchestrates VLAN and security zone updates dynamically
+| Stage | Description | Exit criteria |
+| --- | --- | --- |
+| Manual runbook | Human follows documented steps | Steps are complete and reproducible |
+| Local script | Script performs a narrow task with placeholders | Script has dry-run behavior and no embedded secrets |
+| Lab playbook | Idempotent automation runs in an isolated segment | Logs and rollback evidence are captured |
+| Reviewed deployment | Changes are proposed through version control | Approval, backup, validation, and rollback are documented |
+| Event-driven response | Telemetry can trigger a bounded action | Manual override, rate limits, and safety checks exist |
 
----
+## Event-Driven Automation Guardrails
 
-## LLM-Driven Automation
+Any automation that can isolate hosts, change VLANs, alter firewall rules, or activate decoys should include:
 
-- **Dynamic VLAN Reassignment**: Moves VMs between zones at millisecond scale.  
-- **Honeypot & Tar Pit Control**: Automatic activation based on detected threats.  
-- **Real-Time Remediation**: Adjusts firewall rules or isolates compromised nodes.  
-- **Policy Enforcement**: Ensures compliance with zero-trust and lab segmentation rules.
+- A clear trigger condition.
+- A maximum action scope.
+- A cooldown or rate limit.
+- A dry-run mode.
+- A manual approval option for high-impact changes.
+- Pre-change backup or snapshot behavior.
+- Post-change validation.
+- Human-readable audit logs.
 
----
+## GitHub Workflow
 
-## Benefits
+Use GitHub for documentation and policy review:
 
-- **Speed & Repeatability**: Infrastructure and VMs deployed consistently in minutes.  
-- **Security & Containment**: Automated responses reduce human error and reaction time.  
-- **Observability & Feedback**: Metrics-driven actions provide visibility into system state.  
-- **Portfolio-Grade Showcase**: Demonstrates cutting-edge lab automation practices for prospective employers or collaborators.
+1. Make a small change.
+2. Commit with a focused message.
+3. Run local checks where available.
+4. Push to the wiki or repository.
+5. Record any lab validation evidence in the related wiki page or repository docs.
 
----
+For the main repository, prefer pull requests for policy or automation changes. For wiki-only edits, use small direct commits so page history remains useful.
 
-## Notes
+## Current Repository Notes
 
-- Pipelines are **modular** to support experimentation and future expansion.  
-- IaC scripts are version-controlled and documented for reproducibility.  
-- LLM integration allows **adaptive, AI-driven orchestration** beyond standard static automation.
+The repository includes:
+
+- `docs/infra/scripts/README.md` for script guidance.
+- `docs/infra/lab-playbooks/README.md` for playbook guidance.
+- `docs/infra/lab-firewall-policies/` for firewall policy examples.
+- Numbered documentation pages under `docs/` that mirror the wiki structure.
+
+Several infra directories are intentionally documented as examples or placeholders. Treat them as a foundation for future tested automation, not as ready-to-run production tooling.
+
+## Related Pages
+
+- [Software Stack](03-Software-Stack)
+- [Operations Runbook](11-Operations-Runbook)
+- [Experiment Lifecycle](13-Experiment-Lifecycle)
