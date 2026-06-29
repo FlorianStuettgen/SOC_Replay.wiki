@@ -47,7 +47,7 @@ The repository already has a useful documentation base:
 
 The wiki needed a cleanup pass:
 
-- Several pages had encoding artifacts such as `â€™`, `ðŸ`, and broken symbols.
+- Several pages had mojibake and broken symbol artifacts.
 - Page names used nonstandard dash characters that made URLs harder to read.
 - The wiki did not expose the deeper firewall policy documentation.
 - The existing pages described the lab well, but they did not give operators a repeatable runbook.
