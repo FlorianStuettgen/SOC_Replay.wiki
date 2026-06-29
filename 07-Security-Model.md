@@ -1,89 +1,108 @@
-# SOC_Replay Security Model
+# 07 - Security Model
 
----
+SOC_Replay is intentionally built around containment. The lab is meant to support risky research patterns, but those patterns should remain isolated, monitored, and reversible.
 
-## Overview
+## Security Objectives
 
-SOC_Replay implements a **multi-layered security model** designed for:
+- Protect management, storage, and core infrastructure from experimental workloads.
+- Prevent honeypot and tar pit activity from becoming a path into trusted zones.
+- Keep administrative access limited, authenticated, and logged.
+- Make firewall, VLAN, and automation changes reviewable.
+- Preserve evidence without exposing sensitive data.
 
-- Safe experimentation  
-- Research-grade honeypot deployment  
-- Enterprise-style zero-trust enforcement  
-- Automated threat detection and response  
+## Defense Layers
 
-Security is integrated across **network zones, virtual machines, storage, and automation layers**, with continuous monitoring by a SOC and orchestration via the LLM agent.
+| Layer | Controls | Notes |
+| --- | --- | --- |
+| Physical | Rack organization, labeled cabling, out-of-band management | Supports recovery and auditability |
+| Network | VLANs, ACLs, NAT boundaries, DMZ separation | Primary containment boundary |
+| Host | VM templates, patching, minimal services, snapshots | Keeps workloads recoverable |
+| Application | Service allowlists, test credentials, logging | Reduces unknown exposure |
+| Monitoring | IDS/IPS, firewall logs, dashboard alerts | Provides detection and evidence |
+| Process | Change control, backups, peer review, rollback plans | Prevents accidental unsafe drift |
 
----
+## Trust Rules
 
-## Trust Zones & Network Segmentation
+| Rule | Expected behavior |
+| --- | --- |
+| Management is privileged | Only known admin sources should reach management interfaces |
+| Lab systems are untrusted by default | Allow only the services needed for the experiment |
+| Honeypots are isolated | Never allow honeypots to initiate traffic into trusted zones |
+| Monitoring receives data | Monitoring systems collect logs and metrics without granting broad admin paths |
+| Guest is lowest trust | Guest systems should not reach lab, core, storage, or management by default |
+| Automation is bounded | Automated actions must have scope limits, logs, and rollback paths |
 
-| Zone | Color | Purpose | Security Controls |
-|------|-------|--------|-----------------|
-| **Management** | 🔵 Blue | Administrative systems & OOB access | ACLs, MFA, encrypted management channels |
-| **Core** | 🟢 Green | Core networking & storage | Network ACLs, limited access, VLAN isolation |
-| **DMZ** | 🟡 Yellow | Externally facing services | Firewall policies, IDS feeds, restricted outbound |
-| **Lab** | 🟠 Orange | Application testing | VM sandboxing, dynamic VLAN control, limited external connectivity |
-| **Honeypot** | 🔴 Red | Attacker engagement | Isolated VLANs, full monitoring, tar pits for slowing attacks |
-| **Guest** | ⚫ Black | Temporary / visitor access | Network isolation, minimal privileges |
+## Access Control
 
----
+Recommended access practices:
 
-## VM & Host Hardening
+- Use unique admin accounts where supported.
+- Use MFA for management portals where possible.
+- Prefer SSH/HTTPS over legacy management protocols.
+- Restrict management access to a dedicated management network.
+- Disable unused interfaces and services.
+- Rotate lab credentials after demos, incidents, or shared sessions.
+- Keep credentials out of public documentation and repository history.
 
-- **Qubes OS Templates**: Strict compartmentalization of VMs  
-- **Proxmox VE**: Secure hypervisor management and encrypted storage  
-- **SELKS / Suricata**: Intrusion detection with continuous packet inspection  
-- **Container Security**: Docker and Podman containers run with restricted capabilities  
-- **Patch Management**: Automated via CI/CD pipelines and IaC scripts  
+## Firewall and Segmentation Controls
 
----
+Firewall rules should be written with a clear owner and purpose. Each rule should answer:
 
-## Network Security
+- What source is allowed?
+- What destination is allowed?
+- Which protocol or service is required?
+- Why is the rule needed?
+- When should it be reviewed or removed?
+- What log evidence proves it is working?
 
-- **VLAN Segmentation**: Enforces isolation between Lab, Core, DMZ, and Honeypot zones  
-- **Firewalls & ACLs**: Cisco ASA and SonicWall control ingress and egress traffic  
-- **Zero-Trust Enforcement**: All devices and VMs are treated as untrusted by default  
-- **Monitoring Integration**: Telemetry feeds into SOC and LLM agent for dynamic response  
+See [Firewall Policy Reference](12-Firewall-Policy-Reference) for the repository's ASA and SonicWall documentation map.
 
----
+## Honeypot and Tar Pit Safety
 
-## SOC & Threat Monitoring
+Honeypot and tar pit environments require extra caution:
 
-- Real-time logging of all traffic and system events  
-- Honeypots and tar pits capture attacker behavior for research  
-- Automated LLM-driven responses for threats, including:
-  - Dynamic VLAN reassignment  
-  - VM isolation  
-  - Activation of decoy services  
-- Continuous improvement loop via historical log analysis  
+- Use isolated VLANs.
+- Log inbound and outbound activity.
+- Deny access into management, core, storage, and trusted lab systems.
+- Avoid storing sensitive data on decoy systems.
+- Reset or rebuild from known-good snapshots after experiments.
+- Review collected artifacts before sharing them publicly.
 
----
+## Automation Safety
 
-## LLM-Driven Security Automation
+Automation that changes security state must be treated as privileged:
 
-- Orchestrates **millisecond-scale VLAN shifts** to contain or isolate threats  
-- Automatically arms or disarms honeypots based on detected activity  
-- Correlates telemetry across zones to detect suspicious patterns  
-- Provides **AI-assisted decision-making** for lab security incidents  
+- Use dry-run mode where practical.
+- Require manual approval for high-impact changes.
+- Keep action logs with trigger, target, result, and rollback status.
+- Limit automation credentials to the smallest required scope.
+- Test response playbooks in an isolated zone first.
+- Rate-limit automated responses to avoid loops.
 
----
+## Incident Response Pattern
 
-## Policy & Compliance
+1. Confirm the alert and affected zone.
+2. Preserve relevant logs and packet captures.
+3. Isolate the affected workload if needed.
+4. Export current firewall, switch, and VM state.
+5. Revert or rebuild from a known-good baseline.
+6. Document timeline, root cause, and remediation.
+7. Update rules, runbooks, or dashboards if the incident exposed a gap.
 
-- **Access Control Policies**: Role-based access, MFA for critical systems  
-- **Audit Logging**: Complete traceability of changes, triggers, and responses  
-- **Research Compliance**: Allows safe testing without compromising core or external networks  
-- **Reproducibility**: Security measures codified in IaC and CI/CD pipelines  
+## Public Documentation Rules
 
----
+Do not publish:
 
-## Summary
+- Real passwords, API keys, SSH keys, VPN pre-shared keys, or SNMP communities.
+- Public IP addresses tied to live infrastructure.
+- Private management URLs.
+- Raw packet captures with sensitive third-party data.
+- Serial numbers or asset tags if they create unnecessary exposure.
 
-SOC_Replay security model achieves:
+Use examples, placeholders, and diagrams that explain the design without exposing operational secrets.
 
-- Enterprise-grade isolation and compartmentalization  
-- Continuous monitoring and automated threat response  
-- Dynamic, AI-driven orchestration of security policies  
-- Safe, reproducible experimentation environment  
+## Related Pages
 
-This makes it ideal for both portfolio demonstration and advanced security research.
+- [Network Topology](04-Network-Topology)
+- [Monitoring and Telemetry](06-Monitoring-Telemetry)
+- [Operations Runbook](11-Operations-Runbook)
