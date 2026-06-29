@@ -1,80 +1,109 @@
-# SOC_Replay Use Cases
+# 08 - Use Cases
 
----
+SOC_Replay supports practical security research, operational testing, and portfolio demonstrations. The most useful use cases are the ones that produce repeatable evidence: a plan, telemetry, result notes, and follow-up changes.
 
-## Overview
+## Use Case Summary
 
-SOC_Replay is designed to **simulate enterprise-grade environments** while providing flexibility for experimentation. Its use cases span **security research, network testing, virtualization, automation, and educational demonstration**.
+| Use case | Goal | Evidence to collect |
+| --- | --- | --- |
+| Network segmentation validation | Prove that zones are isolated as designed | Firewall logs, packet captures, route checks |
+| Honeypot observation | Capture attacker interaction safely | Honeypot logs, IDS alerts, timeline notes |
+| Tar pit behavior study | Slow suspicious traffic and measure impact | Connection duration, source behavior, resource impact |
+| IDS/IPS tuning | Improve detection quality | Rule changes, false positives, true positives |
+| Firewall policy testing | Validate NAT, ACL, VPN, and logging controls | Config diff, rule hit counts, test traffic results |
+| VM recovery drill | Practice snapshot and restore operations | Recovery time, validation checklist, lessons learned |
+| Automation dry run | Test scripts or playbooks without live impact | Dry-run logs, expected vs actual changes |
+| SOC demo | Show end-to-end detection and response | Dashboard screenshots, alert timeline, response notes |
 
----
+## Example Experiment: Segmentation Validation
 
-## Virtualization & Lab Testing
+Objective: verify that lab workloads cannot reach management or core services except through approved paths.
 
-- **Multi-VM Experiments**: Run diverse workloads across multiple virtual machines without affecting production systems  
-- **Proxmox & Qubes OS Labs**: Test hypervisor configurations, snapshot recovery, and failover scenarios  
-- **Containerized Services**: Deploy Docker/Podman containers for microservices testing  
+Steps:
 
-**Example:** Deploy a web service cluster in VLAN 10, simulate traffic, and analyze resource usage without impacting other zones.
+1. Record current VLAN, firewall, and route configuration.
+2. Start a controlled test VM in the lab zone.
+3. Attempt only approved connectivity tests.
+4. Confirm denied traffic is logged.
+5. Verify no unexpected route exists to management or storage.
+6. Save results in experiment notes.
 
----
+Success criteria:
 
-## Security Research & Honeypots
+- Allowed traffic works only where expected.
+- Denied traffic is visible in firewall or IDS logs.
+- No lab workload can reach management interfaces.
 
-- **Honeypot Engagement**: Deploy low-interaction honeypots to capture attacker behavior  
-- **Tar Pit Deployment**: Slow down malicious actors for in-depth study  
-- **IDS/IPS Analysis**: Suricata logs fed into SOC for real-time threat intelligence  
+## Example Experiment: Honeypot Observation
 
-**Example:** Simulate a phishing attack on VLAN 10, observe attacker interaction with honeypots, and refine detection rules.
+Objective: observe suspicious traffic without exposing core infrastructure.
 
----
+Steps:
 
-## Network Orchestration & Dynamic VLANs
+1. Revert honeypot VM to a known-good snapshot.
+2. Confirm isolated VLAN placement.
+3. Enable logging and packet capture.
+4. Start decoy services.
+5. Monitor inbound sessions.
+6. Export logs and rebuild or revert the honeypot after the test.
 
-- **Real-Time VLAN Shifts**: Move VMs between zones in milliseconds to contain threats or optimize resources  
-- **LLM-Driven Automation**: Automatically responds to anomalies by reassigning VMs or activating security services  
+Success criteria:
 
-**Example:** Anomalous traffic triggers the LLM agent to shift VM1 from Lab VLAN to isolated Honeypot VLAN for inspection.
+- Honeypot receives only intended exposure.
+- Outbound traffic is denied or tightly controlled.
+- Captured artifacts are stored safely and reviewed before sharing.
 
----
+## Example Experiment: IDS/IPS Rule Tuning
 
-## Automation & CI/CD
+Objective: improve alert quality for lab and DMZ traffic.
 
-- **Infrastructure as Code**: Provision lab environments using Ansible and Terraform  
-- **Continuous Deployment**: Automate updates, patching, and configuration changes  
-- **Event-Driven Responses**: LLM executes automated security or operational workflows based on telemetry  
+Steps:
 
-**Example:** A new application version is automatically deployed to Lab VMs, with monitoring metrics fed to dashboards for validation.
+1. Capture a baseline of normal lab traffic.
+2. Run a benign test that should trigger a known rule.
+3. Review alert severity, metadata, and false positive risk.
+4. Adjust or document rule behavior.
+5. Re-run the test and save before/after results.
 
----
+Success criteria:
 
-## Monitoring & Telemetry Use
+- Expected activity triggers expected alerts.
+- False positives are documented or reduced.
+- Rule changes are versioned.
 
-- **Real-Time Observability**: Track CPU, memory, network, and storage across all zones  
-- **Alerting & Dashboards**: Metrics and logs displayed in Grafana and ELK for proactive responses  
-- **Historical Analysis**: Evaluate trends, anomalies, and attack patterns for research purposes  
+## Example Experiment: Automation Dry Run
 
-**Example:** Analyze honeypot traffic trends over 30 days to refine detection signatures.
+Objective: validate that a script or playbook can report intended changes before touching infrastructure.
 
----
+Steps:
 
-## Research & Educational Demonstration
+1. Run lint and syntax checks.
+2. Run in dry-run mode against an isolated target or mock inventory.
+3. Review expected changes.
+4. Confirm no secrets or live-only addresses are embedded.
+5. Document rollback requirements before any live test.
 
-- **Portfolio Showcase**: Demonstrate enterprise-grade architecture and automation practices  
-- **Teaching Tool**: Use SOC_Replay to educate peers or students about network segmentation, security automation, and CI/CD workflows  
-- **Experimentation**: Test new security frameworks, automation strategies, or networking protocols in a controlled environment  
+Success criteria:
 
-**Example:** Simulate a multi-zone zero-trust network for a classroom demonstration, showing real-time security and orchestration.
+- Dry-run output is understandable.
+- No unexpected live change occurs.
+- The rollback path is documented.
 
----
+## Education and Portfolio Use
 
-## Summary
+SOC_Replay can be used to demonstrate:
 
-SOC_Replay provides a **versatile, secure, and highly automated environment** for:
+- Enterprise-style network segmentation.
+- Firewall rule design and review.
+- SOC monitoring and alert workflows.
+- Honeypot and deception concepts.
+- Infrastructure documentation discipline.
+- Change-control and rollback thinking.
 
-- Security research  
-- Network experimentation  
-- Virtualization and containerized service testing  
-- CI/CD and automation experimentation  
-- Portfolio-quality demonstrations and teaching  
+For public demos, prefer sanitized diagrams, screenshots, and mock addresses.
 
-Its modular design allows users to safely explore advanced infrastructure and security concepts while producing reproducible results.
+## Related Pages
+
+- [Experiment Lifecycle](13-Experiment-Lifecycle)
+- [Monitoring and Telemetry](06-Monitoring-Telemetry)
+- [Firewall Policy Reference](12-Firewall-Policy-Reference)
