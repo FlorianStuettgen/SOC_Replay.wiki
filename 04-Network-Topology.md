@@ -1,80 +1,99 @@
-# SOC_Replay Network Topology
+# 04 - Network Topology
 
----
+SOC_Replay uses segmented networking to keep research workloads, management paths, monitoring traffic, and decoy systems separate. The topology is designed around clear trust zones rather than a flat lab LAN.
 
-## Overview
+## Topology Goals
 
-SOC_Replay employs a **segmented, zero-trust inspired network architecture** designed for:
+- Isolate experiments from management and core infrastructure.
+- Keep honeypot and tar pit traffic observable but contained.
+- Route all relevant security events toward the SOC monitoring plane.
+- Preserve a reliable out-of-band recovery path.
+- Make VLAN, firewall, and routing changes auditable.
 
-- Security research and honeypot deployment  
-- Dynamic VLAN orchestration  
-- Secure access control and monitoring  
-- Multi-zone traffic analysis and policy enforcement  
+## Zone Summary
 
-The topology integrates **physical switches, firewalls, hypervisors, and virtualized VLANs** with real-time orchestration by an LLM agent.
+| Zone | Example VLAN | Purpose | Notes |
+| --- | --- | --- | --- |
+| Management | Management-specific | Admin workstations, hardware management, out-of-band access | Highest protection; limit source networks |
+| Core | Core-specific | Switch, routing, storage, and critical infrastructure | Keep stable; avoid experiment churn |
+| DMZ | DMZ-specific | Externally exposed or semi-trusted services | Tight inbound and outbound policy |
+| Lab | VLAN 10 in existing wiki examples | Application workloads and simulations | Snapshot before risky experiments |
+| Honeypot | VLAN 20 in existing wiki examples | Decoy services and attacker interaction | Full logging and no trust back to core |
+| Tar pit | VLAN 30 in existing wiki examples | Slow suspicious traffic for observation | Treat as hostile-adjacent |
+| Guest | Guest-specific | Temporary or low-trust access | No access to core or management |
 
----
+VLAN IDs in public documentation should be treated as lab examples unless they are verified against current switch and firewall configuration exports.
 
-## VLANs & Zones
+## Traffic Flow
 
-| VLAN / Zone | Color | Purpose | Components |
-|------------|-------|--------|------------|
-| **VLAN 10: App VMs (Lab Zone)** | 🟠 Orange | Application testing, service hosting | VM1, VM2 |
-| **VLAN 20: Honeypots (Honeypot Zone)** | 🔴 Red | Trap and observe malicious activity | Honeypot VM |
-| **VLAN 30: Tar Pits (Honeypot Zone)** | 🔴 Red | Slow down attackers for analysis | Tar Pit VM |
-| **Management Zone** | 🔵 Blue | Admin & out-of-band access | R710, OOB devices |
-| **Core Zone** | 🟢 Green | Routing, storage, critical services | Core switch, EqualLogic |
-| **DMZ Zone** | 🟡 Yellow | Externally facing services | Firewalls, optional DMZ servers |
-| **Guest Zone** | ⚫ Black | Temporary or external access | Isolated guest VMs |
+```mermaid
+graph LR
+    Internet["Internet / external test traffic"] --> FW["Cisco ASA / SonicWall"]
+    FW --> DMZ["DMZ zone"]
+    FW --> Core["Core switch"]
+    Core --> Lab["Lab VLAN"]
+    Core --> Honey["Honeypot / tar pit VLANs"]
+    Core --> Storage["Storage"]
+    MGMT["Management / OOB"] --> Core
+    FW --> SOC["SOC monitoring"]
+    Lab --> SOC
+    Honey --> SOC
+```
 
----
+## Control Boundaries
 
-## Core Networking Components
+| Boundary | Default posture | Reason |
+| --- | --- | --- |
+| Guest to any internal zone | Deny unless explicitly approved | Guest access should never become a pivot path |
+| Lab to core | Deny by default, allow scoped services only | Lab workloads are experimental |
+| Lab to internet | Allow only required protocols through firewall policy | Reduces uncontrolled egress |
+| Honeypot to internal zones | Deny | Honeypots assume adversarial interaction |
+| Management to infrastructure | Allow from known admin sources only | Protects control plane |
+| Monitoring collectors from zones | Allow log and telemetry flows | Required for evidence and alerting |
 
-| Device | Role | Notes |
-|--------|------|------|
-| **Dell X1052P Core Switch** | L2/L3 Routing & VLAN Segmentation | Handles all inter-VLAN routing |
-| **Cisco ASA + SonicWall** | Firewall & IDS Integration | Manages ingress/egress policies and IDS feed |
-| **OpenGear CM4148 + KVM** | Out-of-Band Management | Remote console access for switches and servers |
+## Firewall and Routing Notes
 
----
+The repository includes detailed ASA and SonicWall examples under:
 
-## Traffic Flow Highlights
+- `docs/infra/lab-firewall-policies/`
+- `docs/infra/lab-firewall-policies/Universal Lab Base Policy.md`
 
-- **App VMs → Core Switch**: VLAN traffic flows to switch, segregated by Lab VLAN  
-- **Honeypots / Tar Pits → SOC**: All traffic mirrored to SOC for inspection  
-- **Core Switch → Firewall**: Routed traffic passes through DMZ/firewall for inspection and logging  
-- **Firewall → SOC**: IDS alerts, logs, and telemetry for threat monitoring  
-- **OOB → Hardware**: Admin access to Dell R710, EqualLogic, and other devices for maintenance  
-- **LLM → Hypervisors & SOC**: Dynamic orchestration, VLAN reassignment, and automated alerts
+Those documents are templates and references. Before applying anything to live hardware:
 
----
+- Replace placeholder addresses, credentials, SNMP communities, and keys.
+- Verify interface names and VLAN IDs against the current lab.
+- Back up firewall and switch configuration.
+- Confirm out-of-band access.
+- Test in a non-critical zone first.
 
-## LLM-Driven Dynamic Orchestration
+## Monitoring Paths
 
-- Real-time VLAN shifting at millisecond scale for threat containment  
-- Activation / deactivation of honeypots and tar pits based on detected events  
-- Automated isolation of compromised VMs  
-- Adaptive traffic management without human intervention  
+Security visibility should include:
 
----
+- Firewall logs and NAT events.
+- IDS/IPS alerts.
+- Switch and VLAN changes.
+- Honeypot and tar pit connections.
+- VM and service logs.
+- Automation events, especially isolation or remediation actions.
 
-## Zero-Trust Principles
+Monitoring traffic should be reliable and one-way where practical: systems can send logs to the SOC plane, but monitored systems should not gain administrative access back into the SOC or management plane.
 
-- Network segmentation with strict ACLs per zone  
-- Monitoring and logging at every ingress/egress point  
-- LLM agent enforces policy-driven changes dynamically  
-- Guests and lab experiments strictly isolated from core and management zones  
+## Change Control
 
----
+For every topology change, record:
 
-## Visualization
+- Reason for change.
+- Affected interfaces, VLANs, routes, ACLs, and NAT rules.
+- Expected traffic behavior.
+- Validation evidence.
+- Rollback path.
+- Date, operator, and related experiment or issue.
 
-Use the included **Mermaid diagram** (`/assets/diagram.svg`) to see:
+The [Operations Runbook](11-Operations-Runbook) includes a reusable change workflow.
 
-- Physical rack layout  
-- VLAN-to-VM mapping  
-- Trust zones and traffic flows  
-- LLM orchestration paths  
+## Related Pages
 
-This topology allows SOC_Replay to operate **like an enterprise lab**, enabling secure, repeatable experimentation while providing rich observability and automation.
+- [Security Model](07-Security-Model)
+- [Firewall Policy Reference](12-Firewall-Policy-Reference)
+- [Monitoring and Telemetry](06-Monitoring-Telemetry)
