@@ -1,76 +1,80 @@
-# SOC_Replay Appendix
+# 10 - Appendix
 
----
+The appendix collects repository paths, glossary entries, reference links, and maintenance notes for SOC_Replay.
 
-## 📚 Overview
+## Repository Paths
 
-The Appendix provides **supporting documentation, references, and supplementary information** for SOC_Replay. It includes hardware details, software versions, configuration notes, and external references to aid reproducibility and portfolio presentation.
+| Path | Purpose |
+| --- | --- |
+| `README.md` | Public project overview and wiki entry point |
+| `docs/` | File-based documentation mirror and supporting pages |
+| `docs/infra/lab-firewall-policies/` | ASA, SonicWall, NAT, ACL, VPN, IDS, logging, hardening, and change-control references |
+| `docs/infra/lab-playbooks/` | Placeholder guidance for future playbooks |
+| `docs/infra/scripts/` | Placeholder guidance for future scripts |
+| `assets/diagrams/` | Architecture and topology diagrams |
+| `assets/photos/` | Lab hardware and build photos |
 
----
+## Glossary
 
-## 🏷️ Hardware Reference
+| Term | Meaning |
+| --- | --- |
+| ACL | Access control list; firewall or router rule controlling traffic |
+| CI/CD | Continuous integration and continuous deployment |
+| DMZ | Semi-trusted network segment for exposed services |
+| IDS/IPS | Intrusion detection / intrusion prevention system |
+| IaC | Infrastructure as code |
+| NAT | Network address translation |
+| OOB | Out-of-band management |
+| SELKS | Security monitoring distribution built around Suricata and related tooling |
+| SOC | Security operations center |
+| VLAN | Virtual LAN used for segmentation |
 
-| Device | Model / Specs | Notes |
-|--------|---------------|-------|
-| Dell R710 | Dual Intel Xeon, 96–128GB RAM, RAID | Hypervisor host for lab VMs |
-| EqualLogic FS7610 + Avid Chassis | iSCSI storage array | Proxmox VE-managed LUNs |
-| Dell X1052P | 48-port Gigabit L2/L3 switch | VLAN segmentation and trunking |
-| Cisco ASA | Firewall | Perimeter security and IDS feed |
-| SonicWall | Firewall / DPI | Deep packet inspection and policy enforcement |
-| OpenGear CM4148 + KVM | Out-of-band management | Serial-over-LAN and remote console access |
-| Panasonic Toughbook (SOC) | SELKS + Suricata | Monitoring and log aggregation |
+## Hardware Reference
 
----
+| Device | Role |
+| --- | --- |
+| Dell R710 | Compute and virtualization host |
+| EqualLogic FS7610 / Avid chassis | Storage concepts and VM backing storage |
+| Dell X1052P | Core switch and VLAN segmentation |
+| Cisco ASA 5510 / 5515-X | Firewall, NAT, VPN, and policy enforcement |
+| SonicWall SRA 4200 | Security appliance and remote access experiments |
+| OpenGear CM4148 | Out-of-band management |
+| Panasonic Toughbook | SOC console and monitoring workstation |
 
-## 🖥️ Software Versions
+## Documentation Standards
 
-| Software | Version | Notes |
-|----------|--------|------|
-| Qubes OS | 4.2 | Hypervisor for secure VM compartmentalization |
-| Proxmox VE | 8.x | Virtualization and storage orchestration |
-| SELKS | 8.x | Security monitoring console |
-| Suricata IDS/IPS | 7.x | Real-time threat detection |
-| Terraform | 1.x | Infrastructure provisioning |
-| Docker / Podman | Latest | Container experimentation |
-| Prometheus | 2.x | Metrics collection |
-| Grafana | 10.x | Dashboards & alerting |
-| ELK Stack | 8.x | Centralized log aggregation |
+- Use plain ASCII filenames for wiki pages.
+- Link wiki pages by slug, such as `[Security Model](07-Security-Model)`.
+- Keep deep configuration examples in the repository, not duplicated across many wiki pages.
+- Use placeholders for addresses, keys, communities, and credentials.
+- Include validation and rollback notes for operational guidance.
+- Mark examples clearly when they are not current live configuration.
 
----
+## External References
 
-## 📄 Configuration Notes
+- [Qubes OS Documentation](https://www.qubes-os.org/doc/)
+- [Proxmox VE Documentation](https://pve.proxmox.com/pve-docs/)
+- [SELKS Project](https://www.stamus-networks.com/open-source/selks/)
+- [Suricata Documentation](https://docs.suricata.io/)
+- [Terraform Documentation](https://developer.hashicorp.com/terraform/docs)
+- [Ansible Documentation](https://docs.ansible.com/)
+- [Mermaid Documentation](https://mermaid.js.org/)
 
-- **VLAN Assignments**: Documented in `/wiki-assets/vlan-map.csv`  
-- **Trust Zone Colors**: Blue (Management), Green (Core), Yellow (DMZ), Orange (Lab), Red (Honeypot), Black (Guest)  
-- **Dynamic VLAN Orchestration**: Controlled via LLM agent using real-time metrics  
-- **Patch & Backup Schedule**: Maintained via CI/CD pipelines and scheduled snapshots  
+## Sensitive Data Checklist
 
----
+Before publishing wiki or repository updates, check for:
 
-## 📦 Assets & Resources
+- Passwords and tokens.
+- VPN pre-shared keys.
+- SSH private keys.
+- SNMP community strings.
+- Public IP addresses tied to live infrastructure.
+- Unredacted packet captures.
+- Private management URLs.
+- Serial numbers or tags that do not need to be public.
 
-- **Diagrams**: `/assets/diagram.svg` (architecture and topology)  
-- **Scripts**: `/wiki-assets/automation-scripts/` (Ansible, Terraform, IaC)  
-- **Logs & Metrics**: `/wiki-assets/logs/` (historical telemetry and IDS logs)  
-- **Hardware Inventory**: `/wiki-assets/hardware-list.csv`  
-- **VLAN Map**: `/wiki-assets/vlan-map.csv`  
+## Related Pages
 
----
-
-## 🔗 References
-
-1. [Qubes OS Documentation](https://www.qubes-os.org/doc/)  
-2. [Proxmox VE Administration Guide](https://pve.proxmox.com/pve-docs/)  
-3. [SELKS Project](https://www.stamus-networks.com/open-source/selks/)  
-4. [Suricata IDS/IPS](https://suricata.io/)  
-5. [Terraform Documentation](https://www.terraform.io/docs/)
-6. [Mermaid Live Editor](https://mermaid.live/)  
-   
-
----
-
-## ✅ Notes
-
-- This appendix is intended as a **comprehensive reference** for anyone replicating or reviewing SOC_Replay.  
-- All assets, scripts, and documentation are version-controlled and organized for **easy portfolio presentation**.  
-- Updates to hardware, software, or
+- [Home](Home)
+- [Operations Runbook](11-Operations-Runbook)
+- [Firewall Policy Reference](12-Firewall-Policy-Reference)
